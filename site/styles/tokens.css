@@ -2,19 +2,40 @@
    Rules for using them are in docs/DESIGN.md. Contrast ratios are measured, not estimated. */
 
 /* Familjen Grotesk (Familjen STHLM, Stockholm; weights 400–700) and Albert Sans (weights 100–900),
-   both SIL OFL 1.1, from @fontsource-variable 5.3.0. Self-hosted from site/assets/fonts/ with their
-   licences beside them; ship the latin and latin-ext subsets (Lithuanian needs latin-ext). */
+   both SIL OFL 1.1, from @fontsource-variable 5.3.0, licences beside the files in site/assets/fonts/.
+   Latin and latin-ext subsets (Lithuanian needs latin-ext). The build serves this file from assets/,
+   so font URLs are relative to it. */
 @font-face {
   font-family: "Familjen Grotesk";
-  src: url("../assets/fonts/familjen-grotesk-variable.woff2") format("woff2");
+  src: url("fonts/familjen-grotesk-latin-ext.woff2") format("woff2");
   font-weight: 400 700;
+  font-style: normal;
   font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/familjen-grotesk-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Albert Sans";
-  src: url("../assets/fonts/albert-sans-variable.woff2") format("woff2");
+  src: url("fonts/albert-sans-latin-ext.woff2") format("woff2");
   font-weight: 100 900;
+  font-style: normal;
   font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Albert Sans";
+  src: url("fonts/albert-sans-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
 :root {
@@ -32,9 +53,10 @@
   --fjord-soft: #E3EAF8;   /* fjord tint for selected chips */
   --on-fjord: #FFFFFF;
 
-  /* Per app, set inline on the app's tile or page: style="--accent:#A78BFA; --accent-deep:#5B3FC4; --on-accent:#18201E".
-     --accent-deep and --on-accent are computed at build time (docs/DESIGN.md, Accent rules).
-     --on-accent is #18201E or #FFFFFF in both themes: accents stay bright in dark mode. */
+  /* Per app, set inline on the app's scope by the build:
+       style="--accent:#A78BFA; --accent-deep-light:#6D4FD6; --accent-deep-dark:#B9A3FB; --on-accent:#18201E"
+     --accent-deep-* reach 4.5:1 on --surface in their theme (docs/DESIGN.md, Accent rules); [data-app]
+     below picks the one for the current theme. --on-accent is #18201E or #FFFFFF in both themes. */
   --accent: var(--fjord);
   --accent-deep: var(--fjord);
   --on-accent: var(--on-fjord);
@@ -97,7 +119,11 @@
 /* Anything scoped to one app carries data-app="<id>" and its inline --accent. The wash is declared here,
    not on :root, so it is computed from that element's own --accent. */
 [data-app] {
+  --accent-deep: var(--accent-deep-light, var(--fjord));
   --accent-wash: color-mix(in oklab, var(--accent) 12%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  [data-app] { --accent-deep: var(--accent-deep-dark, var(--fjord)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -22,6 +22,7 @@ catalog/apps.json: which apps are shown, on which shelf, in what order
 node tools/sync.mjs              # harvest every app from its clone (default ../github_gadominas)
 node tools/sync.mjs blogpulse    # just one app
 npm run check                    # repository checks, plus content/ matches the clones
+npm run build                    # content/ → dist/, the site (deployed by .github/workflows/site.yml)
 ```
 
 | I want to… | Do |
@@ -48,14 +49,19 @@ vibelab/
 │   └── blueprints.json      ← the shared building blocks and who uses them
 ├── tools/
 │   ├── sync.mjs             ← harvest the apps into content/
+│   ├── build.mjs            ← build the site into dist/
 │   └── check.mjs            ← JSON, links, paths, snapshots
 ├── site/
 │   ├── site.json            ← the site's URL (https://vibelab.page/) and base path
-│   └── styles/tokens.css    ← every colour, size and timing
+│   ├── pages/               ← the one page's sections, the 404, layout and shared parts
+│   ├── lib/                 ← colour, formatting and the PNG writer
+│   ├── styles/              ← tokens.css (every value) and site.css
+│   ├── scripts/site.js      ← films playing in their cards, the shelf filter, the index's moment
+│   └── assets/fonts/        ← Familjen Grotesk and Albert Sans, with their licences
 └── docs/
     ├── BRAND.md             ← name, tagline, voice, the palette mark
     ├── DESIGN.md            ← Scandinavian, minimal, joyful: the rules
-    ├── SITE-SPEC.md         ← pages, stack, deploy, acceptance
+    ├── SITE-SPEC.md         ← the page, stack, deploy, acceptance
     ├── DATA.md              ← registry, snapshots, sync and its warnings
     └── DEPLOY.md            ← vibelab.page: GitHub Pages and Cloudflare DNS
 ```
@@ -63,6 +69,6 @@ vibelab/
 ## Status
 
 - **Phase 1, done:** registry, sync, content for every public app, brand, design system, site spec, agent instructions.
-- **Phase 2, next:** the site itself (`tools/build.mjs`, pages, the film player, fonts, deploy), built to [docs/SITE-SPEC.md](docs/SITE-SPEC.md) and served at vibelab.page ([docs/DEPLOY.md](docs/DEPLOY.md)).
+- **Phase 2, done:** the site itself, one page (`tools/build.mjs`, a showcase card per app with its screens and its film playing in place, fonts, the deploy workflow), built to [docs/SITE-SPEC.md](docs/SITE-SPEC.md). It goes live at vibelab.page once GitHub Pages and DNS are set up ([docs/DEPLOY.md](docs/DEPLOY.md)).
 
 Clones live next to this repository in `../github_gadominas/` by default; set `VIBELAB_SOURCES` to read them from elsewhere.

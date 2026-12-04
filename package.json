@@ -6,6 +6,7 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "sync": "node tools/sync.mjs",
+    "build": "node tools/build.mjs",
     "sync:check": "node tools/sync.mjs --check",
     "check": "node tools/check.mjs && node tools/sync.mjs --check"
   }

@@ -109,7 +109,7 @@ VIBELAB_SOURCES=~/code node tools/sync.mjs   # clones somewhere else
 | `clone has uncommitted changes` | Sync read files not yet pushed | Commit and push in the app first, or the site will show unreleased copy |
 | `script VERSION … differs from releases.json` | The app's release is half done | Fix it in the app repository |
 | `listed without an icon` | The site will show a monogram | Fine for web projects; otherwise add `docs/icon-1024.png` in the app |
-| `no product site URL` | The app page's primary button falls back to GitHub | Fine for unlisted projects |
+| `no product site URL` | The app card's site button falls back to GitHub | Fine for unlisted projects |
 | `no film (docs/media/promo.mp4)` | A Scriptable app without a film gets no Watch button | Make its film in the app repository (app-blueprints PROMO.md) |
 | `film … not found in the clone` | The film's poster or captions are missing; the film is left out | Rebuild the app's film and product site |
 | `no readable site block` / `no readable BLUEPRINTS block` | promo.js or the script changed shape | Look at the app's file; adjust `readLiteral`'s pattern in sync if the shape changed on purpose |

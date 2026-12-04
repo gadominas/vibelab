@@ -10,7 +10,7 @@ VibeLab is the product site for every app the owner has vibed: Scriptable iPhone
 | `site/` | The site's source: `site/site.json` (URL, base path) and `site/styles/tokens.css` (every design value) |
 | `docs/` | Reference, reached through the pointers below |
 
-**Status:** phase 1 (registry, sync, docs) is done. Phase 2, the site itself (`tools/build.mjs` → `dist/`, deployed to `https://vibelab.page/`), is next and follows `docs/SITE-SPEC.md`.
+**Status:** the site is built, as one page: `npm run build` turns `content/` into `dist/index.html` and `404.html` (templates in `site/pages/`, helpers in `site/lib/`, styles and script in `site/styles/` and `site/scripts/`), and `.github/workflows/site.yml` deploys it to `https://vibelab.page/` once Pages is on (`docs/DEPLOY.md`).
 
 ## Reference: read before the matching work
 
@@ -43,7 +43,7 @@ Each procedure ends with its checks passing. Report any warnings that remain to 
 2. `node tools/sync.mjs <id>`. Every warning is resolved, or explained in your report.
 3. Read the diff of `content/apps/<id>.json`: the version, latest release, copy, film and blueprints match the app's repository. When the film changed, run `node tools/sync.mjs <id> --verify-urls` after the app's site has deployed.
 4. `npm run check` passes.
-5. Once the site exists, `node tools/build.mjs`, then look at the app's tile and page.
+5. `npm run build`, then look at the app's card, its screens and its film playing in the card.
 6. Commit: `Sync: <Name> <version>` (or `Sync: <Name> copy`).
 
 ### Add an app
@@ -53,7 +53,7 @@ Each procedure ends with its checks passing. Report any warnings that remain to 
 3. Add its entry to `catalog/apps.json`: a stable kebab-case `id`; `repo` and `branch` copied exactly from GitHub; `category` from the list; `order` in a gap. Any kind other than `scriptable` also gets a `copy` block taken from its README or site, plus `assets` and, when it has a video, `film`, with a `notes` line saying where each came from.
 4. Start it as `unlisted`, run `node tools/sync.mjs <id>`, and read the snapshot field by field against its sources.
 5. Set `listed`, sync again (this rebuilds `catalog.json` and `releases.json`), and run `npm run check`.
-6. `node tools/sync.mjs <id> --verify-urls` when it has a film. Once the site exists: build, then look at its tile beside its neighbours (DESIGN.md › Accent rules), its page, its film in the player, the palette mark, the log and the blueprint grid.
+6. `node tools/sync.mjs <id> --verify-urls` when it has a film. Then `npm run build` and look at its card beside its neighbours (DESIGN.md › Accent rules), its index icon, its screens, its film playing in the card, the palette mark, the log and the blueprint grid.
 7. Commit: `Add <Name>`.
 
 ### Hide or remove an app
