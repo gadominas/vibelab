@@ -4,10 +4,10 @@ The site is served by GitHub Pages from `gadominas/vibelab`, built and deployed 
 
 ## Facts that shape the setup
 
-- **`.page` is HTTPS-only.** The whole TLD is on the browsers' HSTS preload list, so the site doesn't open until GitHub has issued its certificate.
+- **`.page` is HTTPS-only.** The whole TLD is on the browsers' HSTS preload list (hstspreload.org: `page` is preloaded), so the site doesn't open until GitHub has issued its certificate.
 - **Order matters.** GitHub says to verify the domain and add it to the repository *before* pointing DNS at GitHub; otherwise someone else could claim it. Never add a wildcard record (`*.vibelab.page`).
 - **No CNAME file.** With an Actions deploy, GitHub ignores a `CNAME` file. The domain is set in the repository's Pages settings or through the API.
-- **Cloudflare stays DNS only** (grey cloud) on the Pages records, so GitHub sees its own IPs, can issue the Let's Encrypt certificate and serves the site directly.
+- **Cloudflare stays DNS only** (grey cloud) on the Pages records. This is recommended practice rather than something GitHub's docs state: GitHub checks that the records point at its own addresses before it requests the Let's Encrypt certificate, and Cloudflare's proxy would hide them.
 - **A project-site domain affects only this repository.** The apps' product sites stay at `gadominas.github.io/<App>/`, and VibeLab streams their films from there (cross-origin, served with `access-control-allow-origin: *`).
 
 ## One-time setup

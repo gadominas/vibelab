@@ -1,6 +1,6 @@
 # VibeLab
 
-**Vibed apps.** [vibelab.page](https://vibelab.page/): one calm, joyful home for every app I've vibed: small iPhone apps for Scriptable, browser games for kids, and whatever comes next. Each app keeps its own repository and product site. VibeLab is the shelf they sit on: watch any app's one-minute film right there, then go on to its site. It rebuilds itself from the apps.
+**Vibed apps.** [vibelab.page](https://vibelab.page/): one calm, joyful home for every app I've vibed: small iPhone apps for Scriptable, browser games for kids, and whatever comes next. Each app keeps its own repository and product site. VibeLab is the shelf they sit on: watch an app's film right there, then go on to its site. It rebuilds itself from the apps.
 
 ## How it works
 
