@@ -1,0 +1,253 @@
+{
+  "id": "visionx",
+  "name": "VisionX",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "ai-at-work",
+  "order": 60,
+  "accent": "#E5383B",
+  "headline": [
+    "Sees.",
+    "Understands.",
+    "Acts."
+  ],
+  "sentence": "A photo every few seconds goes in. AI looks at it with your instructions and runs an Apple Shortcut when something happens.",
+  "benefit": "Turn a spare iPhone into a camera that understands and acts",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "Uses Apple Intelligence or your own Claude or OpenAI key"
+  ],
+  "description": "Sees. Understands. Acts. An iPhone app for Scriptable that takes a photo every few seconds, has Claude, OpenAI or Apple Intelligence look at it with your instructions, and runs an Apple Shortcut when something happens.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "apple-intelligence",
+    "computer-vision",
+    "smart-camera",
+    "apple-shortcuts",
+    "license-plate-recognition",
+    "object-counting",
+    "home-automation"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/VisionX/",
+    "repo": "https://github.com/gadominas/VisionX"
+  },
+  "version": "1.24.0",
+  "updated": "2026-11-07",
+  "started": "2026-10-25",
+  "releaseCount": 34,
+  "latest": {
+    "version": "1.24.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained",
+    "highlights": [
+      {
+        "icon": "🧩",
+        "title": "Know what's inside",
+        "text": "Tap any blueprint in Settings › Built with to see what it is, what it does, what it drives and why it matters."
+      },
+      {
+        "icon": "📴",
+        "title": "Works offline",
+        "text": "The descriptions come with VisionX, so they open instantly, with or without a connection."
+      },
+      {
+        "icon": "🔗",
+        "title": "No dead links",
+        "text": "Built with no longer sends you to web pages you can't open."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.24.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.23.5",
+      "date": "2026-11-07",
+      "title": "Ready for the App Store"
+    },
+    {
+      "version": "1.23.4",
+      "date": "2026-11-06",
+      "title": "Small fixes, now tested"
+    },
+    {
+      "version": "1.23.3",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.23.2",
+      "date": "2026-11-03",
+      "title": "Works without iCloud"
+    },
+    {
+      "version": "1.23.1",
+      "date": "2026-11-03",
+      "title": "Delete sessions from the list"
+    },
+    {
+      "version": "1.23.0",
+      "date": "2026-11-03",
+      "title": "Capture when you choose"
+    },
+    {
+      "version": "1.22.0",
+      "date": "2026-10-31",
+      "title": "Anonymous usage, if you agree"
+    },
+    {
+      "version": "1.21.0",
+      "date": "2026-10-31",
+      "title": "Clearer Settings"
+    },
+    {
+      "version": "1.20.0",
+      "date": "2026-10-30",
+      "title": "Opens every time, and AI is one tap away"
+    },
+    {
+      "version": "1.19.1",
+      "date": "2026-10-30",
+      "title": "Headline numbers as tiles"
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-10-29",
+      "title": "VisionX on your Home Screen"
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-10-29",
+      "title": "More room while you capture"
+    },
+    {
+      "version": "1.17.1",
+      "date": "2026-10-29",
+      "title": "Launch screen, now shared"
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-10-29",
+      "title": "Sees. Understands. Acts."
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-10-29",
+      "title": "Pick shortcuts, copy triggers"
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-10-29",
+      "title": "Charts you can actually see"
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-10-29",
+      "title": "Live, analyzing, analyzed: one row"
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-10-28",
+      "title": "See the analysis happen"
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-10-28",
+      "title": "Send your shortcuts everything"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-28",
+      "title": "Pause, follow along, see it drawn"
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-10-28",
+      "title": "Watch it live, keep every session"
+    },
+    {
+      "version": "1.9.1",
+      "date": "2026-10-28",
+      "title": "AI settings opens on top"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-28",
+      "title": "Settings, your way"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-28",
+      "title": "Claude joins OpenAI and Apple Intelligence"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-27",
+      "title": "Never miss an update"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-26",
+      "title": "Triggers for repeated moments"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-26",
+      "title": "Triggers in step with photos"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-26",
+      "title": "See what the AI sees"
+    },
+    {
+      "version": "1.3.1",
+      "date": "2026-10-26",
+      "title": "Apple Intelligence, hands-free"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-26",
+      "title": "Better instructions in one tap"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-26",
+      "title": "Zoom while capturing"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-26",
+      "title": "Say it your way"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-25",
+      "title": "Your iPhone as a smart camera"
+    }
+  ],
+  "assets": {
+    "icon": "apps/visionx/icon.png",
+    "banner": "apps/visionx/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/VisionX",
+    "branch": "main",
+    "commit": "4486f67",
+    "commitDate": "2026-12-04"
+  }
+}

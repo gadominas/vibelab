@@ -1,0 +1,258 @@
+{
+  "$schema": "../schema/apps.schema.json",
+  "owner": "gadominas",
+  "categories": [
+    {
+      "id": "catch-up",
+      "label": "Catch up"
+    },
+    {
+      "id": "family",
+      "label": "Family"
+    },
+    {
+      "id": "ai-at-work",
+      "label": "AI at work"
+    },
+    {
+      "id": "move",
+      "label": "Move"
+    },
+    {
+      "id": "little-tools",
+      "label": "Little tools"
+    }
+  ],
+  "apps": [
+    {
+      "id": "blogpulse",
+      "kind": "scriptable",
+      "dir": "BlogPulse",
+      "repo": "gadominas/BlogPulse",
+      "branch": "main",
+      "script": "BlogPulse.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "catch-up",
+      "order": 10
+    },
+    {
+      "id": "strava-daily-digest",
+      "kind": "scriptable",
+      "dir": "StravaFeed",
+      "repo": "gadominas/StravaFeed",
+      "branch": "main",
+      "script": "Strava Daily Digest.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "catch-up",
+      "order": 20
+    },
+    {
+      "id": "stockit",
+      "kind": "scriptable",
+      "dir": "Stockit",
+      "repo": "gadominas/StockIt",
+      "branch": "main",
+      "script": "Stockit.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "catch-up",
+      "order": 30
+    },
+    {
+      "id": "dienynas-plus",
+      "kind": "scriptable",
+      "dir": "Tamo-",
+      "repo": "gadominas/Tamo-",
+      "branch": "master",
+      "script": "Dienynas.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "family",
+      "order": 40
+    },
+    {
+      "id": "reading-stars",
+      "kind": "scriptable",
+      "dir": "Reading-Stars",
+      "repo": "gadominas/Reading-Stars",
+      "branch": "main",
+      "script": "Reading Stars.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "family",
+      "order": 50
+    },
+    {
+      "id": "visionx",
+      "kind": "scriptable",
+      "dir": "VisionX",
+      "repo": "gadominas/VisionX",
+      "branch": "main",
+      "script": "VisionX.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "ai-at-work",
+      "order": 60
+    },
+    {
+      "id": "vintly",
+      "kind": "scriptable",
+      "dir": "Vintly",
+      "repo": "gadominas/Vintly",
+      "branch": "main",
+      "script": "Vintly.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "ai-at-work",
+      "order": 70
+    },
+    {
+      "id": "grillit",
+      "kind": "scriptable",
+      "dir": "GrillIt",
+      "repo": "gadominas/GrillIt",
+      "branch": "main",
+      "script": "GrillIt.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "ai-at-work",
+      "order": 80
+    },
+    {
+      "id": "go2fgym",
+      "kind": "scriptable",
+      "dir": "Go2FGym",
+      "repo": "gadominas/Go2FGym",
+      "branch": "main",
+      "script": "Go2FGym.js",
+      "visibility": "public",
+      "status": "listed",
+      "category": "move",
+      "order": 90
+    },
+    {
+      "id": "wall-runner",
+      "kind": "web",
+      "dir": "WallRunner",
+      "repo": "gadominas/WallRunner",
+      "branch": "main",
+      "visibility": "public",
+      "status": "listed",
+      "category": "move",
+      "order": 100,
+      "site": "https://gadominas.github.io/WallRunner/",
+      "assets": {
+        "icon": null,
+        "banner": "assets/screens/title.png"
+      },
+      "copy": {
+        "name": "Wall Runner",
+        "accent": "#FFD23F",
+        "headline": [
+          "Your kid is the controller."
+        ],
+        "sentence": "Body-controlled games for kids. Play on a phone or a laptop with a front-facing camera, or project the game onto a wall for the big version.",
+        "benefit": "Games for kids, played by moving: step, jump, squat, raise your hands",
+        "facts": [
+          "Free",
+          "Runs in the browser",
+          "No controller, no install, no server"
+        ],
+        "description": "Body-controlled browser games for kids. A phone or laptop camera reads how you move; everything runs in one browser tab."
+      },
+      "notes": "No header.json: copy taken from README.md and index.html (h1, meta description). Accent from the landing page's palette."
+    },
+    {
+      "id": "insomnia",
+      "kind": "macos",
+      "dir": "insomnia",
+      "repo": "gadominas/Insomnia",
+      "branch": "main",
+      "visibility": "public",
+      "status": "unlisted",
+      "category": "little-tools",
+      "order": 110,
+      "copy": {
+        "name": "Insomnia",
+        "accent": "#F4B740",
+        "headline": [
+          "One click.",
+          "Stays awake.",
+          "Sleeps later."
+        ],
+        "sentence": "A free, open-source menu bar app that keeps your Mac awake, for as long as you need or for a set number of hours, then lets it sleep.",
+        "benefit": "Keep your Mac awake from the menu bar",
+        "facts": [
+          "Free and open source",
+          "macOS menu bar"
+        ],
+        "description": "A small macOS menu bar app that keeps your Mac awake."
+      },
+      "notes": "Copy from site/index.html (h1, meta description, title). Version from Info.plist."
+    },
+    {
+      "id": "onair",
+      "kind": "web",
+      "dir": "onair",
+      "repo": "gadominas/OnAir",
+      "branch": "main",
+      "visibility": "public",
+      "status": "unlisted",
+      "category": "little-tools",
+      "order": 120,
+      "assets": {
+        "icon": null,
+        "banner": "docs/presentation.png"
+      },
+      "copy": {
+        "name": "OnAir",
+        "accent": "#3ACEA9",
+        "headline": [
+          "Live agenda.",
+          "Presentation screen.",
+          "Speaker timer."
+        ],
+        "sentence": "A live agenda, presentation screen and speaker timer for single-track events, driven by one JSON file.",
+        "benefit": "Keep a one-day event on time, on every screen in the room",
+        "facts": [
+          "No build step",
+          "No database",
+          "Static pages plus one agenda.json"
+        ],
+        "description": "A live agenda, presentation screen and speaker timer for single-track events."
+      },
+      "notes": "No product site yet. Copy from README.md. Accent from themes.mjs."
+    },
+    {
+      "id": "balletopia",
+      "kind": "concept",
+      "dir": "Balletopia",
+      "repo": "gadominas/Balletopia",
+      "branch": "docs/foundation",
+      "visibility": "public",
+      "status": "unlisted",
+      "category": "family",
+      "order": 130,
+      "assets": {
+        "icon": null,
+        "banner": null
+      },
+      "copy": {
+        "name": "Balletopia",
+        "accent": "#F9A8D4",
+        "headline": [
+          "Safe classical ballet for children under 10."
+        ],
+        "sentence": "Safe classical ballet for children under 10, guided by parents, with feedback from professional ballerinas.",
+        "benefit": "Ballet lessons that follow a child's age, in dance worlds they pick",
+        "facts": [
+          "Planned for iOS and Android"
+        ],
+        "description": "A planned mobile app for safe classical ballet for children, guided by parents."
+      },
+      "notes": "Product plan only, no app yet. Copy from README.md. Accent chosen for VibeLab."
+    }
+  ]
+}

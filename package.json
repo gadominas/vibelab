@@ -1,0 +1,12 @@
+{
+  "name": "vibelab",
+  "private": true,
+  "description": "VibeLab: the product site for every vibed app, rebuilt from each app's own repository.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sync": "node tools/sync.mjs",
+    "sync:check": "node tools/sync.mjs --check",
+    "check": "node tools/check.mjs && node tools/sync.mjs --check"
+  }
+}

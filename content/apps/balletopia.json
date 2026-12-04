@@ -1,0 +1,39 @@
+{
+  "id": "balletopia",
+  "name": "Balletopia",
+  "kind": "concept",
+  "status": "unlisted",
+  "category": "family",
+  "order": 130,
+  "accent": "#F9A8D4",
+  "headline": [
+    "Safe classical ballet for children under 10."
+  ],
+  "sentence": "Safe classical ballet for children under 10, guided by parents, with feedback from professional ballerinas.",
+  "benefit": "Ballet lessons that follow a child's age, in dance worlds they pick",
+  "facts": [
+    "Planned for iOS and Android"
+  ],
+  "description": "A planned mobile app for safe classical ballet for children, guided by parents.",
+  "topics": [],
+  "links": {
+    "site": null,
+    "repo": "https://github.com/gadominas/Balletopia"
+  },
+  "version": null,
+  "updated": "2026-12-04",
+  "started": "2026-12-04",
+  "releaseCount": 0,
+  "latest": null,
+  "releases": [],
+  "assets": {
+    "icon": null,
+    "banner": null
+  },
+  "source": {
+    "repo": "gadominas/Balletopia",
+    "branch": "docs/foundation",
+    "commit": "865fe3f",
+    "commitDate": "2026-12-04"
+  }
+}

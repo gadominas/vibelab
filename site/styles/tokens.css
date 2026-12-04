@@ -1,0 +1,105 @@
+/* VibeLab design tokens: the single source of truth for colour, type, space, shape and motion.
+   Rules for using them are in docs/DESIGN.md. Contrast ratios are measured, not estimated. */
+
+/* Familjen Grotesk (Familjen STHLM, Stockholm; weights 400–700) and Albert Sans (weights 100–900),
+   both SIL OFL 1.1, from @fontsource-variable 5.3.0. Self-hosted from site/assets/fonts/ with their
+   licences beside them; ship the latin and latin-ext subsets (Lithuanian needs latin-ext). */
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("../assets/fonts/familjen-grotesk-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Albert Sans";
+  src: url("../assets/fonts/albert-sans-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Colour, light: birch and snow, cool and slightly green, never cream. */
+  --paper: #F4F5F2;        /* page */
+  --surface: #FFFFFF;      /* tiles, sheets */
+  --sunk: #ECEEEA;         /* wells, code, inactive chips */
+  --line: #DDE1DC;         /* the one hairline */
+  --ink: #18201E;          /* 15.2:1 on paper */
+  --ink-2: #47524E;        /* 7.4:1 on paper: secondary text */
+  --muted: #66716D;        /* 4.6:1 on paper: captions, dates */
+  --fjord: #2450B8;        /* VibeLab's own colour: links, focus, primary button. 6.6:1 on paper, white on it 7.2:1 */
+  --fjord-soft: #E3EAF8;   /* fjord tint for selected chips */
+  --on-fjord: #FFFFFF;
+
+  /* Per app, set inline on the app's tile or page: style="--accent:#A78BFA; --accent-deep:#5B3FC4; --on-accent:#18201E".
+     --accent-deep and --on-accent are computed at build time (docs/DESIGN.md, Accent rules).
+     --on-accent is #18201E or #FFFFFF in both themes: accents stay bright in dark mode. */
+  --accent: var(--fjord);
+  --accent-deep: var(--fjord);
+  --on-accent: var(--on-fjord);
+
+  /* Type */
+  --font-display: "Familjen Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.8125rem;                          /* 13px: meta */
+  --text-sm: 0.9375rem;                          /* 15px: captions, chips */
+  --text-md: 1.0625rem;                          /* 17px: body */
+  --text-lg: 1.25rem;                            /* 20px: lead */
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);      /* tile and section titles */
+  --text-2xl: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);    /* page titles */
+  --text-hero: clamp(3.5rem, 1.8rem + 8vw, 8rem);      /* the home headline only */
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-body: 1.55;
+  --tracking-display: -0.025em;
+  --measure: 62ch;
+
+  /* Space: 4px base */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --page-max: 1200px;
+  --gutter: clamp(16px, 4vw, 32px);
+
+  /* Shape */
+  --r-sm: 10px;             /* chips, buttons */
+  --r-md: 20px;             /* tiles, images */
+  --r-lg: 32px;             /* hero bands */
+  --r-pill: 999px;
+  --r-icon: 22.37%;         /* iOS app icon corner, on any size */
+  --shadow-lift: 0 1px 2px rgb(24 32 30 / 0.06), 0 12px 32px -12px rgb(24 32 30 / 0.18);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 160ms;
+  --t-base: 240ms;
+  --t-slow: 420ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Colour, dark: a winter night by the water, not near-black with one acid accent. */
+    --paper: #101513;
+    --surface: #171D1B;
+    --sunk: #0B0F0E;
+    --line: #27302D;
+    --ink: #EEF1EE;        /* 16.2:1 on paper */
+    --ink-2: #B8C1BD;      /* 10.0:1 */
+    --muted: #8C9692;      /* 6.1:1 */
+    --fjord: #8FB0FF;      /* 8.6:1 on paper; paper on it 8.6:1 */
+    --fjord-soft: #1C2742;
+    --on-fjord: #101513;
+    --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -12px rgb(0 0 0 / 0.6);
+  }
+}
+
+/* Anything scoped to one app carries data-app="<id>" and its inline --accent. The wash is declared here,
+   not on :root, so it is computed from that element's own --accent. */
+[data-app] {
+  --accent-wash: color-mix(in oklab, var(--accent) 12%, var(--surface));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; --t-base: 0ms; --t-slow: 0ms; }
+}

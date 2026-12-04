@@ -1,0 +1,57 @@
+{
+  "brand": "VibeLab",
+  "apps": [
+    "blogpulse",
+    "strava-daily-digest",
+    "stockit",
+    "dienynas-plus",
+    "reading-stars",
+    "visionx",
+    "vintly",
+    "grillit",
+    "go2fgym",
+    "wall-runner"
+  ],
+  "categories": [
+    {
+      "id": "catch-up",
+      "label": "Catch up",
+      "apps": [
+        "blogpulse",
+        "strava-daily-digest",
+        "stockit"
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "apps": [
+        "dienynas-plus",
+        "reading-stars"
+      ]
+    },
+    {
+      "id": "ai-at-work",
+      "label": "AI at work",
+      "apps": [
+        "visionx",
+        "vintly",
+        "grillit"
+      ]
+    },
+    {
+      "id": "move",
+      "label": "Move",
+      "apps": [
+        "go2fgym",
+        "wall-runner"
+      ]
+    }
+  ],
+  "stats": {
+    "apps": 10,
+    "releases": 313,
+    "since": "2026-10-16",
+    "lastRelease": "2026-12-03"
+  }
+}

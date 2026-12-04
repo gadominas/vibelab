@@ -1,0 +1,148 @@
+{
+  "id": "vintly",
+  "name": "Vintly",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "ai-at-work",
+  "order": 70,
+  "accent": "#2DD4BF",
+  "headline": [
+    "Snap.",
+    "Price.",
+    "Sell."
+  ],
+  "sentence": "Phone photos in, Vinted listings out: written, priced and posted for you.",
+  "benefit": "Turn the pile you no longer need into money.",
+  "facts": [
+    "Free and open source, for iPhone and iPad, inside the free Scriptable app. One file, no server, no sign-up. Bring your own Claude or OpenAI key."
+  ],
+  "description": "Snap. Price. Sell. Turn phone photos into Vinted listings with AI: sorted into items, cleaned, written, priced and posted with one tap. Free, for iPhone and iPad. A Scriptable app.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "vinted",
+    "ai",
+    "claude",
+    "openai",
+    "second-hand",
+    "resale",
+    "reselling",
+    "listing-generator",
+    "background-removal",
+    "barcode-scanner",
+    "ios-widget",
+    "ipad",
+    "declutter",
+    "sustainability"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/Vintly/",
+    "repo": "https://github.com/gadominas/Vintly"
+  },
+  "version": "1.10.2",
+  "updated": "2026-11-09",
+  "started": "2026-11-06",
+  "releaseCount": 16,
+  "latest": {
+    "version": "1.10.2",
+    "date": "2026-11-09",
+    "title": "Conversations fit the screen",
+    "highlights": []
+  },
+  "releases": [
+    {
+      "version": "1.10.2",
+      "date": "2026-11-09",
+      "title": "Conversations fit the screen"
+    },
+    {
+      "version": "1.10.1",
+      "date": "2026-11-09",
+      "title": "Lighter on memory, and back if the screen drops"
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-11-08",
+      "title": "A log to catch the crash"
+    },
+    {
+      "version": "1.9.1",
+      "date": "2026-11-08",
+      "title": "Sorting that doesn't trip"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-11-08",
+      "title": "See every photo large"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-11-08",
+      "title": "Barcodes that read, posts in line"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-11-08",
+      "title": "Errors you can read, and fix with one tap"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-11-08",
+      "title": "Snap a pile, post from the list"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.4.1",
+      "date": "2026-11-07",
+      "title": "Ready for the App Store"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-06",
+      "title": "Every detail, looked up"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-06",
+      "title": "Pull to refresh"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-06",
+      "title": "See what's happening"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-06",
+      "title": "Messages, listings and stickers"
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-11-06",
+      "title": "Signed in, for real"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-06",
+      "title": "Snap it, list it"
+    }
+  ],
+  "assets": {
+    "icon": "apps/vintly/icon.png",
+    "banner": "apps/vintly/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/Vintly",
+    "branch": "main",
+    "commit": "dd0106a",
+    "commitDate": "2026-12-04"
+  }
+}

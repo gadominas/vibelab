@@ -1,0 +1,42 @@
+{
+  "id": "insomnia",
+  "name": "Insomnia",
+  "kind": "macos",
+  "status": "unlisted",
+  "category": "little-tools",
+  "order": 110,
+  "accent": "#F4B740",
+  "headline": [
+    "One click.",
+    "Stays awake.",
+    "Sleeps later."
+  ],
+  "sentence": "A free, open-source menu bar app that keeps your Mac awake, for as long as you need or for a set number of hours, then lets it sleep.",
+  "benefit": "Keep your Mac awake from the menu bar",
+  "facts": [
+    "Free and open source",
+    "macOS menu bar"
+  ],
+  "description": "A small macOS menu bar app that keeps your Mac awake.",
+  "topics": [],
+  "links": {
+    "site": "https://gadominas.github.io/Insomnia/",
+    "repo": "https://github.com/gadominas/Insomnia"
+  },
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "started": "2026-09-22",
+  "releaseCount": 0,
+  "latest": null,
+  "releases": [],
+  "assets": {
+    "icon": "apps/insomnia/icon.png",
+    "banner": "apps/insomnia/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/Insomnia",
+    "branch": "main",
+    "commit": "e90ddb4",
+    "commitDate": "2026-11-30"
+  }
+}

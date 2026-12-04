@@ -1,0 +1,141 @@
+{
+  "id": "grillit",
+  "name": "GrillIt",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "ai-at-work",
+  "order": 80,
+  "accent": "#FB923C",
+  "headline": [
+    "Pitch.",
+    "Get grilled.",
+    "Share."
+  ],
+  "sentence": "A rough idea goes in. AI grills it one question at a time, and your team gets it sharper, with every answer on its card.",
+  "benefit": "Ideas your team has already pressure-tested",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "Needs your team's GrillIt server (a free Cloudflare Worker)",
+    "Posting uses your own Claude or OpenAI key"
+  ],
+  "description": "Pitch. Get grilled. Share. An iPhone app for Scriptable where teams share ideas in channels, and AI grills every idea before it's posted.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "cloudflare-workers",
+    "cloudflare-d1",
+    "ideas",
+    "team-collaboration"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/GrillIt/",
+    "repo": "https://github.com/gadominas/GrillIt"
+  },
+  "version": "1.5.2",
+  "updated": "2026-12-03",
+  "started": "2026-11-29",
+  "releaseCount": 12,
+  "latest": {
+    "version": "1.5.2",
+    "date": "2026-12-03",
+    "title": "Pull to refresh, up to date",
+    "highlights": [
+      {
+        "icon": "🔄",
+        "title": "Same pull, same words",
+        "text": "Pull down at the top of a screen to refresh, exactly as before: Pull to refresh, Release to refresh, Refreshing…"
+      },
+      {
+        "icon": "🧩",
+        "title": "In step with the other apps",
+        "text": "The pull follows the newest shared design, the one the other apps use, so it behaves the same everywhere."
+      },
+      {
+        "icon": "✅",
+        "title": "Nothing else changes",
+        "text": "Grills, channels, the widget and your server work exactly as before."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-03",
+      "title": "Pull to refresh, up to date"
+    },
+    {
+      "version": "1.5.1",
+      "date": "2026-11-30",
+      "title": "Answers always post"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-11-29",
+      "title": "Answer a challenge with a grill"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-29",
+      "title": "See what changed"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-29",
+      "title": "Never stuck on Loading"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-29",
+      "title": "Pull to refresh"
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-11-29",
+      "title": "Update a channel's context"
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-11-29",
+      "title": "Room for the whole story"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-29",
+      "title": "Grilled against the whole channel"
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-11-29",
+      "title": "Your iPhone is recognised by the server"
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-11-29",
+      "title": "Settings look like every other app"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-29",
+      "title": "Get your ideas grilled"
+    }
+  ],
+  "assets": {
+    "icon": "apps/grillit/icon.png",
+    "banner": "apps/grillit/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/GrillIt",
+    "branch": "main",
+    "commit": "de8eb43",
+    "commitDate": "2026-12-04"
+  }
+}

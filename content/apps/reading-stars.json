@@ -1,0 +1,366 @@
+{
+  "id": "reading-stars",
+  "name": "Reading Stars",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "family",
+  "order": 50,
+  "accent": "#FACC15",
+  "headline": [
+    "Read.",
+    "Match.",
+    "Shine."
+  ],
+  "sentence": "Words and pictures go in. First-try answers come out as tokens your child can swap for real pocket money.",
+  "benefit": "Reading practice your kids ask for",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "In English, Lithuanian and Spanish",
+    "AI is optional, with your own Claude or OpenAI key"
+  ],
+  "description": "Read. Match. Shine. A picture-and-word reading game for kids on iPhone, in Lithuanian, English and Spanish, built for Scriptable, where first-try answers earn tokens a parent can swap for real pocket money.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "ios-widget",
+    "reading",
+    "kids",
+    "education",
+    "learning-game",
+    "pocket-money",
+    "lithuanian",
+    "spanish"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/Reading-Stars/",
+    "repo": "https://github.com/gadominas/Reading-Stars"
+  },
+  "version": "1.19.0",
+  "updated": "2026-11-07",
+  "started": "2026-10-21",
+  "releaseCount": 33,
+  "latest": {
+    "version": "1.19.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained",
+    "highlights": [
+      {
+        "icon": "🧩",
+        "title": "Know what's inside",
+        "text": "Tap any blueprint in Settings › Built with to see what it is, what it does, what it drives and why it matters."
+      },
+      {
+        "icon": "📴",
+        "title": "Works offline",
+        "text": "The descriptions come with Reading Stars, so they open instantly, with or without a connection."
+      },
+      {
+        "icon": "🔗",
+        "title": "No dead links",
+        "text": "Built with no longer sends you to web pages you can't open."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.19.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.18.7",
+      "date": "2026-11-07",
+      "title": {
+        "en": "A widget for the iPhone app",
+        "lt": "Valdiklis iPhone programėlei",
+        "es": "Un widget para la app de iPhone"
+      }
+    },
+    {
+      "version": "1.18.6",
+      "date": "2026-11-07",
+      "title": {
+        "en": "Checked behind the scenes",
+        "lt": "Patikrinta užkulisiuose",
+        "es": "Revisada entre bastidores"
+      }
+    },
+    {
+      "version": "1.18.5",
+      "date": "2026-11-07",
+      "title": {
+        "en": "Ready for the App Store",
+        "lt": "Paruošta App Store",
+        "es": "Lista para la App Store"
+      }
+    },
+    {
+      "version": "1.18.4",
+      "date": "2026-11-06",
+      "title": "Ready for the iPhone app"
+    },
+    {
+      "version": "1.18.3",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.18.2",
+      "date": "2026-11-03",
+      "title": "Heard in silent mode"
+    },
+    {
+      "version": "1.18.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Readable in every theme",
+        "lt": "Įskaitoma bet kokioje temoje",
+        "es": "Legible en todos los temas"
+      }
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "A trophy for a golden album",
+        "lt": "Trofėjus už auksinį albumą",
+        "es": "Un trofeo por un álbum dorado"
+      }
+    },
+    {
+      "version": "1.17.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Bubbles stay with their sticker",
+        "lt": "Burbulas lieka prie lipduko",
+        "es": "La burbuja sigue a su pegatina"
+      }
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Words in Settings, a shortcut up front",
+        "lt": "Žodžiai nustatymuose, nuoroda priekyje",
+        "es": "Palabras en Ajustes, atajo delante"
+      }
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Learn exactly these words",
+        "lt": "Mokykitės būtent šių žodžių",
+        "es": "Aprende justo estas palabras"
+      }
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Your words only",
+        "lt": "Tik jūsų žodžiai",
+        "es": "Solo tus palabras"
+      }
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Every word, your way",
+        "lt": "Visi žodžiai – kaip norite",
+        "es": "Todas las palabras, a tu manera"
+      }
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Stickers talk with AI",
+        "lt": "Lipdukai kalba su DI",
+        "es": "Las pegatinas hablan con IA"
+      }
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Stickers say hello",
+        "lt": "Lipdukai sveikinasi",
+        "es": "Las pegatinas saludan"
+      }
+    },
+    {
+      "version": "1.11.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Nothing under the stickers",
+        "lt": "Niekas po lipdukais",
+        "es": "Nada bajo las pegatinas"
+      }
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "A little reading coach",
+        "lt": "Mažasis skaitymo treneris",
+        "es": "Un pequeño entrenador de lectura"
+      }
+    },
+    {
+      "version": "1.10.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Everything on one screen",
+        "lt": "Viskas viename ekrane",
+        "es": "Todo en una pantalla"
+      }
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Funny pictures and stickers",
+        "lt": "Linksmi paveikslėliai ir lipdukai",
+        "es": "Imágenes divertidas y pegatinas"
+      }
+    },
+    {
+      "version": "1.9.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Cheer first, then the word",
+        "lt": "Pirma džiaugsmas, tada žodis",
+        "es": "Primero el aplauso, luego la palabra"
+      }
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Choose the voice",
+        "lt": "Pasirinkite balsą",
+        "es": "Elige la voz"
+      }
+    },
+    {
+      "version": "1.8.2",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Every book word gets played",
+        "lt": "Kiekvienas knygos žodis žaidžiamas",
+        "es": "Cada palabra del libro se juega"
+      }
+    },
+    {
+      "version": "1.8.1",
+      "date": "2026-11-01",
+      "title": {
+        "en": "Book photos, fixed",
+        "lt": "Knygų nuotraukos veikia",
+        "es": "Fotos de libros, arregladas"
+      }
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-31",
+      "title": {
+        "en": "Learns with your kid",
+        "lt": "Mokosi kartu su vaiku",
+        "es": "Aprende con tu hijo"
+      }
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-31",
+      "title": {
+        "en": "Anonymous usage, if you agree",
+        "lt": "Anoniminė statistika, jei sutinkate",
+        "es": "Uso anónimo, si aceptas"
+      }
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-31",
+      "title": {
+        "en": "Clearer Settings",
+        "lt": "Aiškesni nustatymai",
+        "es": "Ajustes más claros"
+      }
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-30",
+      "title": {
+        "en": "Opens every time",
+        "lt": "Atsidaro kiekvieną kartą",
+        "es": "Se abre siempre"
+      }
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-29",
+      "title": {
+        "en": "Stars on your Home Screen",
+        "lt": "Žvaigždės pagrindiniame ekrane",
+        "es": "Estrellas en tu pantalla de inicio"
+      }
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-29",
+      "title": {
+        "en": "Read. Match. Shine.",
+        "lt": "Skaityk. Rask. Spindėk.",
+        "es": "Lee. Elige. Brilla."
+      }
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-28",
+      "title": {
+        "en": "Make it yours",
+        "lt": "Pritaikyk sau",
+        "es": "A tu manera"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-27",
+      "title": {
+        "en": "Never miss an update",
+        "lt": "Nepraleisk nė vieno atnaujinimo",
+        "es": "No te pierdas ninguna novedad"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-21",
+      "title": {
+        "en": "Reading Stars is here",
+        "lt": "Skaitymo žvaigždės jau čia",
+        "es": "Llega Estrellas lectoras"
+      }
+    }
+  ],
+  "assets": {
+    "icon": "apps/reading-stars/icon.png",
+    "banner": "apps/reading-stars/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/Reading-Stars",
+    "branch": "main",
+    "commit": "c3e4f6e",
+    "commitDate": "2026-12-04"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": "dienynas-plus",
+  "name": "Dienynas+",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "family",
+  "order": 40,
+  "accent": "#60A5FA",
+  "headline": [
+    "Messages.",
+    "Homework.",
+    "Calm."
+  ],
+  "sentence": "Your child's TAMO dienynas goes in. Today's lessons, homework and messages come out on one calm page.",
+  "benefit": "Your child's school day, clear at a glance",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "Needs a TAMO dienynas parent account",
+    "In English and Lithuanian",
+    "AI is optional, with your own Claude or OpenAI key"
+  ],
+  "description": "Messages. Homework. Calm. An iPhone app for Scriptable that shows your child's TAMO dienynas, the Lithuanian school e-diary, as one calm page of today's lessons, homework, messages and grades, with a widget and an AI chat about the week.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "ios-widget",
+    "tamo",
+    "tamo-dienynas",
+    "e-diary",
+    "school",
+    "homework",
+    "parents",
+    "lithuania"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/Tamo-/",
+    "repo": "https://github.com/gadominas/Tamo-"
+  },
+  "version": "1.16.0",
+  "updated": "2026-11-29",
+  "started": "2026-10-23",
+  "releaseCount": 23,
+  "latest": {
+    "version": "1.16.0",
+    "date": "2026-11-29",
+    "title": "Pull to refresh",
+    "highlights": [
+      {
+        "icon": "⬇️",
+        "title": "Pull down to refresh",
+        "text": "Pull the day down from the top to load the latest from TAMO."
+      },
+      {
+        "icon": "🔄",
+        "title": "It tells you when to let go",
+        "text": "Release to refresh appears once you've pulled far enough; let go sooner and nothing happens."
+      },
+      {
+        "icon": "🧘",
+        "title": "Never in the way",
+        "text": "It doesn't start over a sheet or a message, or when you swipe sideways."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.16.0",
+      "date": "2026-11-29",
+      "title": "Pull to refresh"
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.14.4",
+      "date": "2026-11-07",
+      "title": "Ready for the App Store"
+    },
+    {
+      "version": "1.14.3",
+      "date": "2026-11-06",
+      "title": "Steadier offline"
+    },
+    {
+      "version": "1.14.2",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.14.1",
+      "date": "2026-11-03",
+      "title": "Works without iCloud"
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-11-01",
+      "title": "Log out any time"
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-11-01",
+      "title": "Room for every child"
+    },
+    {
+      "version": "1.12.1",
+      "date": "2026-11-01",
+      "title": "Rounder photos"
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-11-01",
+      "title": "Switch children with one tap"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-31",
+      "title": "Anonymous usage, if you agree"
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-10-31",
+      "title": "Clearer Settings"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-30",
+      "title": "Opens every time"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-29",
+      "title": "Today at a glance"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-29",
+      "title": "Messages. Homework. Calm."
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-28",
+      "title": "Make it yours"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-28",
+      "title": "Ask with Claude or OpenAI"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-27",
+      "title": "Never miss an update"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-25",
+      "title": "Know the moment something's new"
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-10-25",
+      "title": "A tidier Today screen"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-25",
+      "title": "Ask knows everything, and remembers"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-23",
+      "title": "Ask about the school week"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-23",
+      "title": "First release"
+    }
+  ],
+  "assets": {
+    "icon": "apps/dienynas-plus/icon.png",
+    "banner": "apps/dienynas-plus/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/Tamo-",
+    "branch": "master",
+    "commit": "ea3daad",
+    "commitDate": "2026-12-04"
+  }
+}

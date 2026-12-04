@@ -1,0 +1,314 @@
+{
+  "id": "stockit",
+  "name": "Stockit",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "catch-up",
+  "order": 30,
+  "accent": "#34D399",
+  "headline": [
+    "Track.",
+    "Read.",
+    "Decide."
+  ],
+  "sentence": "Your stocks go in. Prices, the news around them and a plain-English story of what's going on come out.",
+  "benefit": "Know what moved your stocks, in plain English",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "No account, no subscription",
+    "AI is optional, with your own Claude or OpenAI key"
+  ],
+  "description": "Track. Read. Decide. An iPhone app for Scriptable with your portfolio, watchlist, key numbers in plain English, the headlines around your stocks and an optional AI briefing you can listen to; not financial advice.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "ios-widget",
+    "stocks",
+    "stock-market",
+    "portfolio-tracker",
+    "watchlist",
+    "personal-finance",
+    "yahoo-finance"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/StockIt/",
+    "repo": "https://github.com/gadominas/StockIt"
+  },
+  "version": "1.29.0",
+  "updated": "2026-11-29",
+  "started": "2026-10-29",
+  "releaseCount": 46,
+  "latest": {
+    "version": "1.29.0",
+    "date": "2026-11-29",
+    "title": "Pull to refresh",
+    "highlights": [
+      {
+        "icon": "⬇️",
+        "title": "Pull down to refresh",
+        "text": "Pull the list down from the top to fetch the latest prices and news."
+      },
+      {
+        "icon": "🔄",
+        "title": "It tells you when to let go",
+        "text": "Release to refresh appears once you've pulled far enough; let go sooner and nothing happens."
+      },
+      {
+        "icon": "🧘",
+        "title": "Never in the way",
+        "text": "It doesn't start over a sheet, during a refresh, or when you swipe sideways."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.29.0",
+      "date": "2026-11-29",
+      "title": "Pull to refresh"
+    },
+    {
+      "version": "1.28.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.27.2",
+      "date": "2026-11-07",
+      "title": "Ready for the App Store"
+    },
+    {
+      "version": "1.27.1",
+      "date": "2026-11-06",
+      "title": "Assessment, top right"
+    },
+    {
+      "version": "1.27.0",
+      "date": "2026-11-06",
+      "title": "Your portfolio, assessed"
+    },
+    {
+      "version": "1.26.0",
+      "date": "2026-11-06",
+      "title": "Your portfolio at a glance"
+    },
+    {
+      "version": "1.25.0",
+      "date": "2026-11-06",
+      "title": "Tickers you can tap"
+    },
+    {
+      "version": "1.24.1",
+      "date": "2026-11-05",
+      "title": "Gains that match your broker"
+    },
+    {
+      "version": "1.24.0",
+      "date": "2026-11-05",
+      "title": "One company, several markets"
+    },
+    {
+      "version": "1.23.0",
+      "date": "2026-11-05",
+      "title": "The month on the widget"
+    },
+    {
+      "version": "1.22.0",
+      "date": "2026-11-05",
+      "title": "What insiders are doing"
+    },
+    {
+      "version": "1.21.1",
+      "date": "2026-11-04",
+      "title": "Built with Widgets 1.1.0"
+    },
+    {
+      "version": "1.21.0",
+      "date": "2026-11-04",
+      "title": "Your stocks on the widget"
+    },
+    {
+      "version": "1.20.3",
+      "date": "2026-11-04",
+      "title": "A slight pull is enough"
+    },
+    {
+      "version": "1.20.2",
+      "date": "2026-11-04",
+      "title": "Pull down to close"
+    },
+    {
+      "version": "1.20.1",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.20.0",
+      "date": "2026-11-02",
+      "title": "Your order, your favourites"
+    },
+    {
+      "version": "1.19.5",
+      "date": "2026-11-03",
+      "title": "Heard in silent mode"
+    },
+    {
+      "version": "1.19.4",
+      "date": "2026-11-02",
+      "title": "Try again, for real"
+    },
+    {
+      "version": "1.19.3",
+      "date": "2026-11-02",
+      "title": "Through Google's consent wall"
+    },
+    {
+      "version": "1.19.2",
+      "date": "2026-11-02",
+      "title": "Articles: see what happened"
+    },
+    {
+      "version": "1.19.1",
+      "date": "2026-11-02",
+      "title": "Articles open again"
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-11-02",
+      "title": "Today's session, and the one before"
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-11-01",
+      "title": "Read it here"
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-10-31",
+      "title": "Hear it, follow it"
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-10-31",
+      "title": "Anonymous usage, if you agree"
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-10-31",
+      "title": "Clearer Settings"
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-10-30",
+      "title": "A tidier portfolio"
+    },
+    {
+      "version": "1.13.3",
+      "date": "2026-10-30",
+      "title": "Safer with your data"
+    },
+    {
+      "version": "1.13.2",
+      "date": "2026-10-30",
+      "title": "AI, from the start"
+    },
+    {
+      "version": "1.13.1",
+      "date": "2026-10-30",
+      "title": "No key, no AI"
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-10-30",
+      "title": "An invitation to AI"
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-10-30",
+      "title": "Checks that read your totals"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-30",
+      "title": "Privacy for demos"
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-10-30",
+      "title": "Strategies, suggested and yours"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-30",
+      "title": "A clearer portfolio check"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-30",
+      "title": "Check against your broker"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-30",
+      "title": "Ideas you can judge"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-30",
+      "title": "All your money, one currency"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-30",
+      "title": "Your markets, your plans"
+    },
+    {
+      "version": "1.4.1",
+      "date": "2026-10-30",
+      "title": "Opens every time"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-30",
+      "title": "Tap a stock, hear its news"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-30",
+      "title": "Hear the whole story"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-30",
+      "title": "Flash, at a glance"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-29",
+      "title": "Flash news, read to you"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-29",
+      "title": "Your stocks, explained"
+    }
+  ],
+  "assets": {
+    "icon": "apps/stockit/icon.png",
+    "banner": "apps/stockit/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/StockIt",
+    "branch": "main",
+    "commit": "66701af",
+    "commitDate": "2026-12-04"
+  }
+}

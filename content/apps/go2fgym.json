@@ -1,0 +1,278 @@
+{
+  "id": "go2fgym",
+  "name": "Go2FGym",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "move",
+  "order": 90,
+  "accent": "#A3E635",
+  "headline": [
+    "Pick.",
+    "Lift.",
+    "Log."
+  ],
+  "sentence": "The muscles you want to train go in. A workout with how-to demos, logged sets and your next plan come out.",
+  "benefit": "Know what to lift, and see yourself get stronger",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "AI coach is optional, with your own Claude or OpenAI key"
+  ],
+  "description": "Pick. Lift. Log. An iPhone app for Scriptable where you pick the muscles to train, see how each exercise is done, log your sets with a rest timer, and let an optional AI coach build your next workout.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "ios-widget",
+    "fitness",
+    "workout-tracker",
+    "strength-training",
+    "home-gym",
+    "exercise-library",
+    "strava"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/Go2FGym/",
+    "repo": "https://github.com/gadominas/Go2FGym"
+  },
+  "version": "1.25.0",
+  "updated": "2026-11-28",
+  "started": "2026-10-20",
+  "releaseCount": 39,
+  "latest": {
+    "version": "1.25.0",
+    "date": "2026-11-28",
+    "title": "Your music never stops",
+    "highlights": [
+      {
+        "icon": "🎧",
+        "title": "Music keeps playing",
+        "text": "Logging a set no longer stops Spotify, YouTube or podcasts. The app plays no audio itself."
+      },
+      {
+        "icon": "🔔",
+        "title": "Rest-over sound",
+        "text": "A notification sound tells you rest is over, on top of your music, even with the phone locked."
+      },
+      {
+        "icon": "🟢",
+        "title": "GO! stays",
+        "text": "The green GO! banner and flash still show when the rest ends."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.25.0",
+      "date": "2026-11-28",
+      "title": "Your music never stops"
+    },
+    {
+      "version": "1.24.1",
+      "date": "2026-11-18",
+      "title": "Preview in the Lift show"
+    },
+    {
+      "version": "1.24.0",
+      "date": "2026-11-18",
+      "title": "Never lose your place"
+    },
+    {
+      "version": "1.23.0",
+      "date": "2026-11-18",
+      "title": "Train for your goal"
+    },
+    {
+      "version": "1.22.1",
+      "date": "2026-11-18",
+      "title": "Smooth gallery"
+    },
+    {
+      "version": "1.22.0",
+      "date": "2026-11-18",
+      "title": "Exercise gallery"
+    },
+    {
+      "version": "1.21.0",
+      "date": "2026-11-18",
+      "title": "Clear muscle choices"
+    },
+    {
+      "version": "1.20.1",
+      "date": "2026-11-17",
+      "title": "Set editor always there"
+    },
+    {
+      "version": "1.20.0",
+      "date": "2026-11-17",
+      "title": "Train without leaving the show"
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-11-17",
+      "title": "The Lift show"
+    },
+    {
+      "version": "1.18.1",
+      "date": "2026-11-17",
+      "title": "Keep your music playing"
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.17.2",
+      "date": "2026-11-07",
+      "title": "Ready for the App Store"
+    },
+    {
+      "version": "1.17.1",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-11-03",
+      "title": "Hear the timer in silent mode"
+    },
+    {
+      "version": "1.16.4",
+      "date": "2026-11-03",
+      "title": "Works without iCloud"
+    },
+    {
+      "version": "1.16.3",
+      "date": "2026-11-02",
+      "title": "Round buttons for every action"
+    },
+    {
+      "version": "1.16.2",
+      "date": "2026-11-02",
+      "title": "Tidier exercise buttons"
+    },
+    {
+      "version": "1.16.1",
+      "date": "2026-11-02",
+      "title": "Complete where your thumb is"
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-10-31",
+      "title": "The AI does what you say"
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-10-31",
+      "title": "Anonymous usage, if you agree"
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-10-31",
+      "title": "Clearer Settings"
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-10-30",
+      "title": "Opens every time"
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-10-29",
+      "title": "Your week at a glance"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-29",
+      "title": "Your workout, live"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-29",
+      "title": "Pick. Lift. Log."
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-10-29",
+      "title": "Fewer mis-taps"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-29",
+      "title": "Train in your own order"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-29",
+      "title": "Easier to get around"
+    },
+    {
+      "version": "1.7.2",
+      "date": "2026-10-29",
+      "title": "No more black screen"
+    },
+    {
+      "version": "1.7.1",
+      "date": "2026-10-28",
+      "title": "A tidier header"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-28",
+      "title": "Settings, your way"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-28",
+      "title": "Your AI coach, Claude or OpenAI"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-27",
+      "title": "Never miss an update"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-27",
+      "title": "Your next workout in one tap"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-26",
+      "title": "See your progress"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-26",
+      "title": "Meet your AI coach"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-21",
+      "title": "Safer training, more equipment"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-20",
+      "title": "Your home gym coach"
+    }
+  ],
+  "assets": {
+    "icon": "apps/go2fgym/icon.png",
+    "banner": "apps/go2fgym/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/Go2FGym",
+    "branch": "main",
+    "commit": "4bee3b4",
+    "commitDate": "2026-12-04"
+  }
+}

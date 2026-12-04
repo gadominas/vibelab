@@ -1,0 +1,248 @@
+{
+  "id": "blogpulse",
+  "name": "BlogPulse",
+  "kind": "scriptable",
+  "status": "listed",
+  "category": "catch-up",
+  "order": 10,
+  "accent": "#A78BFA",
+  "headline": [
+    "Scan.",
+    "Read.",
+    "Rate."
+  ],
+  "sentence": "The tech blogs you follow go in. New posts, sorted by topic and summarised in seconds, come out.",
+  "benefit": "Every tech blog you follow, caught up in minutes",
+  "facts": [
+    "Free",
+    "iPhone and iPad",
+    "Runs in the free Scriptable app",
+    "AI is optional, with your own Claude or OpenAI key"
+  ],
+  "description": "Scan. Read. Rate. An iPhone app for Scriptable that checks the tech blogs you follow each time you open it, sorts new posts into topics, and with your own Claude or OpenAI key writes summaries you can read or hear.",
+  "topics": [
+    "scriptable",
+    "scriptable-app",
+    "ios",
+    "iphone",
+    "javascript",
+    "app-blueprints",
+    "ai",
+    "claude",
+    "openai",
+    "ios-widget",
+    "rss-reader",
+    "rss",
+    "feed-reader",
+    "engineering-blogs",
+    "summarization",
+    "text-to-speech"
+  ],
+  "links": {
+    "site": "https://gadominas.github.io/BlogPulse/",
+    "repo": "https://github.com/gadominas/BlogPulse"
+  },
+  "version": "1.23.0",
+  "updated": "2026-11-07",
+  "started": "2026-10-28",
+  "releaseCount": 33,
+  "latest": {
+    "version": "1.23.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained",
+    "highlights": [
+      {
+        "icon": "🧩",
+        "title": "Know what's inside",
+        "text": "Tap any blueprint in Settings › Built with to see what it is, what it does, what it drives and why it matters."
+      },
+      {
+        "icon": "📴",
+        "title": "Works offline",
+        "text": "The descriptions come with BlogPulse, so they open instantly, with or without a connection."
+      },
+      {
+        "icon": "🔗",
+        "title": "No dead links",
+        "text": "Built with no longer sends you to web pages you can't open."
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "1.23.0",
+      "date": "2026-11-07",
+      "title": "Built with, explained"
+    },
+    {
+      "version": "1.22.0",
+      "date": "2026-11-07",
+      "title": "Later means later"
+    },
+    {
+      "version": "1.21.1",
+      "date": "2026-11-06",
+      "title": "Two fixes"
+    },
+    {
+      "version": "1.21.0",
+      "date": "2026-11-05",
+      "title": "Read posts fold away"
+    },
+    {
+      "version": "1.20.0",
+      "date": "2026-11-04",
+      "title": "Invite, then you decide"
+    },
+    {
+      "version": "1.19.4",
+      "date": "2026-11-04",
+      "title": "Opens on any iPhone"
+    },
+    {
+      "version": "1.19.3",
+      "date": "2026-11-03",
+      "title": "Silent mode, shared"
+    },
+    {
+      "version": "1.19.2",
+      "date": "2026-11-03",
+      "title": "Listen with silent mode on"
+    },
+    {
+      "version": "1.19.1",
+      "date": "2026-11-03",
+      "title": "Works without iCloud"
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-11-03",
+      "title": "Fewer walls"
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-11-02",
+      "title": "Invite, your way"
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-11-02",
+      "title": "Invite in one tap"
+    },
+    {
+      "version": "1.16.1",
+      "date": "2026-11-01",
+      "title": "Easier questions"
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-11-01",
+      "title": "A reader inside BlogPulse"
+    },
+    {
+      "version": "1.15.1",
+      "date": "2026-10-31",
+      "title": "Room for the player"
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-10-31",
+      "title": "Follow along as you listen"
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-10-31",
+      "title": "Anonymous usage, if you agree"
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-10-31",
+      "title": "Clearer Settings"
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-10-30",
+      "title": "See what AI can do"
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-10-30",
+      "title": "Read it later"
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-10-30",
+      "title": "Listen to whole articles"
+    },
+    {
+      "version": "1.9.2",
+      "date": "2026-10-29",
+      "title": "No more black screen"
+    },
+    {
+      "version": "1.9.1",
+      "date": "2026-10-29",
+      "title": "Opens every time"
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-10-29",
+      "title": "Opens straight away"
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-10-29",
+      "title": "Your top pick on the Home Screen"
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-10-29",
+      "title": "Catch up in one tap"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-10-29",
+      "title": "Scan. Read. Rate."
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-10-29",
+      "title": "Updates you won't miss"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-10-29",
+      "title": "Natural AI voices"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-10-29",
+      "title": "Listen to your news"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-10-28",
+      "title": "Built with"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-10-28",
+      "title": "Pull down to refresh"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-28",
+      "title": "Your tech blogs, sorted and summarised"
+    }
+  ],
+  "assets": {
+    "icon": "apps/blogpulse/icon.png",
+    "banner": "apps/blogpulse/banner.png"
+  },
+  "source": {
+    "repo": "gadominas/BlogPulse",
+    "branch": "main",
+    "commit": "277657b",
+    "commitDate": "2026-12-04"
+  }
+}

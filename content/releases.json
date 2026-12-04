@@ -1,0 +1,2309 @@
+[
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.5.2",
+    "date": "2026-12-03",
+    "title": "Pull to refresh, up to date"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.5.1",
+    "date": "2026-11-30",
+    "title": "Answers always post"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.16.0",
+    "date": "2026-11-29",
+    "title": "Pull to refresh"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.5.0",
+    "date": "2026-11-29",
+    "title": "Answer a challenge with a grill"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.4.0",
+    "date": "2026-11-29",
+    "title": "See what changed"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.3.0",
+    "date": "2026-11-29",
+    "title": "Never stuck on Loading"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.2.0",
+    "date": "2026-11-29",
+    "title": "Pull to refresh"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.1.2",
+    "date": "2026-11-29",
+    "title": "Update a channel's context"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.1.1",
+    "date": "2026-11-29",
+    "title": "Room for the whole story"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.1.0",
+    "date": "2026-11-29",
+    "title": "Grilled against the whole channel"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.0.2",
+    "date": "2026-11-29",
+    "title": "Your iPhone is recognised by the server"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.0.1",
+    "date": "2026-11-29",
+    "title": "Settings look like every other app"
+  },
+  {
+    "app": "grillit",
+    "name": "GrillIt",
+    "version": "1.0.0",
+    "date": "2026-11-29",
+    "title": "Get your ideas grilled"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.29.0",
+    "date": "2026-11-29",
+    "title": "Pull to refresh"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.25.0",
+    "date": "2026-11-28",
+    "title": "Your music never stops"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.47.0",
+    "date": "2026-11-22",
+    "title": "A night run to open with"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.24.1",
+    "date": "2026-11-18",
+    "title": "Preview in the Lift show"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.24.0",
+    "date": "2026-11-18",
+    "title": "Never lose your place"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.23.0",
+    "date": "2026-11-18",
+    "title": "Train for your goal"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.22.1",
+    "date": "2026-11-18",
+    "title": "Smooth gallery"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.22.0",
+    "date": "2026-11-18",
+    "title": "Exercise gallery"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.21.0",
+    "date": "2026-11-18",
+    "title": "Clear muscle choices"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.20.1",
+    "date": "2026-11-17",
+    "title": "Set editor always there"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.20.0",
+    "date": "2026-11-17",
+    "title": "Train without leaving the show"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.19.0",
+    "date": "2026-11-17",
+    "title": "The Lift show"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.18.1",
+    "date": "2026-11-17",
+    "title": "Keep your music playing"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.46.1",
+    "date": "2026-11-15",
+    "title": "Comments read right"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.46.0",
+    "date": "2026-11-09",
+    "title": "Several photos, one poster"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.10.2",
+    "date": "2026-11-09",
+    "title": "Conversations fit the screen"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.10.1",
+    "date": "2026-11-09",
+    "title": "Lighter on memory, and back if the screen drops"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.45.0",
+    "date": "2026-11-08",
+    "title": "Your comic, your plot"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.44.1",
+    "date": "2026-11-08",
+    "title": "Sharper comment instructions"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.10.0",
+    "date": "2026-11-08",
+    "title": "A log to catch the crash"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.9.1",
+    "date": "2026-11-08",
+    "title": "Sorting that doesn't trip"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.9.0",
+    "date": "2026-11-08",
+    "title": "See every photo large"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.8.0",
+    "date": "2026-11-08",
+    "title": "Barcodes that read, posts in line"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.7.0",
+    "date": "2026-11-08",
+    "title": "Errors you can read, and fix with one tap"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.6.0",
+    "date": "2026-11-08",
+    "title": "Snap a pile, post from the list"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.23.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.22.0",
+    "date": "2026-11-07",
+    "title": "Later means later"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.15.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.14.4",
+    "date": "2026-11-07",
+    "title": "Ready for the App Store"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.18.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.17.2",
+    "date": "2026-11-07",
+    "title": "Ready for the App Store"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.19.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.7",
+    "date": "2026-11-07",
+    "title": {
+      "en": "A widget for the iPhone app",
+      "lt": "Valdiklis iPhone programėlei",
+      "es": "Un widget para la app de iPhone"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.6",
+    "date": "2026-11-07",
+    "title": {
+      "en": "Checked behind the scenes",
+      "lt": "Patikrinta užkulisiuose",
+      "es": "Revisada entre bastidores"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.5",
+    "date": "2026-11-07",
+    "title": {
+      "en": "Ready for the App Store",
+      "lt": "Paruošta App Store",
+      "es": "Lista para la App Store"
+    }
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.28.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.27.2",
+    "date": "2026-11-07",
+    "title": "Ready for the App Store"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.44.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.43.3",
+    "date": "2026-11-07",
+    "title": "Tested end to end"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.43.2",
+    "date": "2026-11-07",
+    "title": "The right number of ideas"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.43.1",
+    "date": "2026-11-07",
+    "title": "Clean stats wait for you"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.43.0",
+    "date": "2026-11-07",
+    "title": "Ideas built on your draft"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.42.0",
+    "date": "2026-11-07",
+    "title": "Before and after"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.41.0",
+    "date": "2026-11-07",
+    "title": "The redesign studio"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.40.1",
+    "date": "2026-11-07",
+    "title": "Clean stats that fit"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.40.0",
+    "date": "2026-11-07",
+    "title": "Your photo, redesigned"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.39.0",
+    "date": "2026-11-07",
+    "title": "Your posting assistant"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.38.2",
+    "date": "2026-11-07",
+    "title": "App Store ready"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.5.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.4.1",
+    "date": "2026-11-07",
+    "title": "Ready for the App Store"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.24.0",
+    "date": "2026-11-07",
+    "title": "Built with, explained"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.5",
+    "date": "2026-11-07",
+    "title": "Ready for the App Store"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.21.1",
+    "date": "2026-11-06",
+    "title": "Two fixes"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.14.3",
+    "date": "2026-11-06",
+    "title": "Steadier offline"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.4",
+    "date": "2026-11-06",
+    "title": "Ready for the iPhone app"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.27.1",
+    "date": "2026-11-06",
+    "title": "Assessment, top right"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.27.0",
+    "date": "2026-11-06",
+    "title": "Your portfolio, assessed"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.26.0",
+    "date": "2026-11-06",
+    "title": "Your portfolio at a glance"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.25.0",
+    "date": "2026-11-06",
+    "title": "Tickers you can tap"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.4.0",
+    "date": "2026-11-06",
+    "title": "Every detail, looked up"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.3.0",
+    "date": "2026-11-06",
+    "title": "Pull to refresh"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.2.0",
+    "date": "2026-11-06",
+    "title": "See what's happening"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.1.0",
+    "date": "2026-11-06",
+    "title": "Messages, listings and stickers"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.0.1",
+    "date": "2026-11-06",
+    "title": "Signed in, for real"
+  },
+  {
+    "app": "vintly",
+    "name": "Vintly",
+    "version": "1.0.0",
+    "date": "2026-11-06",
+    "title": "Snap it, list it"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.4",
+    "date": "2026-11-06",
+    "title": "Small fixes, now tested"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.21.0",
+    "date": "2026-11-05",
+    "title": "Read posts fold away"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.24.1",
+    "date": "2026-11-05",
+    "title": "Gains that match your broker"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.24.0",
+    "date": "2026-11-05",
+    "title": "One company, several markets"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.23.0",
+    "date": "2026-11-05",
+    "title": "The month on the widget"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.22.0",
+    "date": "2026-11-05",
+    "title": "What insiders are doing"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.20.0",
+    "date": "2026-11-04",
+    "title": "Invite, then you decide"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.19.4",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.14.2",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.17.1",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.3",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.21.1",
+    "date": "2026-11-04",
+    "title": "Built with Widgets 1.1.0"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.21.0",
+    "date": "2026-11-04",
+    "title": "Your stocks on the widget"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.20.3",
+    "date": "2026-11-04",
+    "title": "A slight pull is enough"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.20.2",
+    "date": "2026-11-04",
+    "title": "Pull down to close"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.20.1",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.38.1",
+    "date": "2026-11-04",
+    "title": "Share when you're ready"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.38.0",
+    "date": "2026-11-04",
+    "title": "The comic factory"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.37.0",
+    "date": "2026-11-04",
+    "title": "Comics drawn by AI"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.36.0",
+    "date": "2026-11-04",
+    "title": "Early risers first"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.35.2",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.3",
+    "date": "2026-11-04",
+    "title": "Opens on any iPhone"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.19.3",
+    "date": "2026-11-03",
+    "title": "Silent mode, shared"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.19.2",
+    "date": "2026-11-03",
+    "title": "Listen with silent mode on"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.19.1",
+    "date": "2026-11-03",
+    "title": "Works without iCloud"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.19.0",
+    "date": "2026-11-03",
+    "title": "Fewer walls"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.14.1",
+    "date": "2026-11-03",
+    "title": "Works without iCloud"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.17.0",
+    "date": "2026-11-03",
+    "title": "Hear the timer in silent mode"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.16.4",
+    "date": "2026-11-03",
+    "title": "Works without iCloud"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.2",
+    "date": "2026-11-03",
+    "title": "Heard in silent mode"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.5",
+    "date": "2026-11-03",
+    "title": "Heard in silent mode"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.35.1",
+    "date": "2026-11-03",
+    "title": "Works without iCloud"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.35.0",
+    "date": "2026-11-03",
+    "title": "Your activities, on top only"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.2",
+    "date": "2026-11-03",
+    "title": "Works without iCloud"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.1",
+    "date": "2026-11-03",
+    "title": "Delete sessions from the list"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.23.0",
+    "date": "2026-11-03",
+    "title": "Capture when you choose"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.18.0",
+    "date": "2026-11-02",
+    "title": "Invite, your way"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.17.0",
+    "date": "2026-11-02",
+    "title": "Invite in one tap"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.16.3",
+    "date": "2026-11-02",
+    "title": "Round buttons for every action"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.16.2",
+    "date": "2026-11-02",
+    "title": "Tidier exercise buttons"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.16.1",
+    "date": "2026-11-02",
+    "title": "Complete where your thumb is"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.20.0",
+    "date": "2026-11-02",
+    "title": "Your order, your favourites"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.4",
+    "date": "2026-11-02",
+    "title": "Try again, for real"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.3",
+    "date": "2026-11-02",
+    "title": "Through Google's consent wall"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.2",
+    "date": "2026-11-02",
+    "title": "Articles: see what happened"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.1",
+    "date": "2026-11-02",
+    "title": "Articles open again"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.19.0",
+    "date": "2026-11-02",
+    "title": "Today's session, and the one before"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.34.2",
+    "date": "2026-11-02",
+    "title": "Delivered, then gone"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.34.1",
+    "date": "2026-11-02",
+    "title": "Early-riser tags everywhere"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.34.0",
+    "date": "2026-11-02",
+    "title": "Early risers, on the photo"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.33.1",
+    "date": "2026-11-02",
+    "title": "Log in works again"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.33.0",
+    "date": "2026-11-02",
+    "title": "Log out of Strava"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.16.1",
+    "date": "2026-11-01",
+    "title": "Easier questions"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.16.0",
+    "date": "2026-11-01",
+    "title": "A reader inside BlogPulse"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.14.0",
+    "date": "2026-11-01",
+    "title": "Log out any time"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.13.0",
+    "date": "2026-11-01",
+    "title": "Room for every child"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.12.1",
+    "date": "2026-11-01",
+    "title": "Rounder photos"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.12.0",
+    "date": "2026-11-01",
+    "title": "Switch children with one tap"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Readable in every theme",
+      "lt": "Įskaitoma bet kokioje temoje",
+      "es": "Legible en todos los temas"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.18.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "A trophy for a golden album",
+      "lt": "Trofėjus už auksinį albumą",
+      "es": "Un trofeo por un álbum dorado"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.17.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Bubbles stay with their sticker",
+      "lt": "Burbulas lieka prie lipduko",
+      "es": "La burbuja sigue a su pegatina"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.17.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Words in Settings, a shortcut up front",
+      "lt": "Žodžiai nustatymuose, nuoroda priekyje",
+      "es": "Palabras en Ajustes, atajo delante"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.16.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Learn exactly these words",
+      "lt": "Mokykitės būtent šių žodžių",
+      "es": "Aprende justo estas palabras"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.15.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Your words only",
+      "lt": "Tik jūsų žodžiai",
+      "es": "Solo tus palabras"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.14.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Every word, your way",
+      "lt": "Visi žodžiai – kaip norite",
+      "es": "Todas las palabras, a tu manera"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.13.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Stickers talk with AI",
+      "lt": "Lipdukai kalba su DI",
+      "es": "Las pegatinas hablan con IA"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.12.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Stickers say hello",
+      "lt": "Lipdukai sveikinasi",
+      "es": "Las pegatinas saludan"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.11.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Nothing under the stickers",
+      "lt": "Niekas po lipdukais",
+      "es": "Nada bajo las pegatinas"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.11.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "A little reading coach",
+      "lt": "Mažasis skaitymo treneris",
+      "es": "Un pequeño entrenador de lectura"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.10.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Everything on one screen",
+      "lt": "Viskas viename ekrane",
+      "es": "Todo en una pantalla"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.10.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Funny pictures and stickers",
+      "lt": "Linksmi paveikslėliai ir lipdukai",
+      "es": "Imágenes divertidas y pegatinas"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.9.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Cheer first, then the word",
+      "lt": "Pirma džiaugsmas, tada žodis",
+      "es": "Primero el aplauso, luego la palabra"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.9.0",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Choose the voice",
+      "lt": "Pasirinkite balsą",
+      "es": "Elige la voz"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.8.2",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Every book word gets played",
+      "lt": "Kiekvienas knygos žodis žaidžiamas",
+      "es": "Cada palabra del libro se juega"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.8.1",
+    "date": "2026-11-01",
+    "title": {
+      "en": "Book photos, fixed",
+      "lt": "Knygų nuotraukos veikia",
+      "es": "Fotos de libros, arregladas"
+    }
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.18.0",
+    "date": "2026-11-01",
+    "title": "Read it here"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.32.1",
+    "date": "2026-11-01",
+    "title": "Tidier story and weather"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.32.0",
+    "date": "2026-11-01",
+    "title": "Your story, your rules"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.31.0",
+    "date": "2026-11-01",
+    "title": "Three looks for the comic"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.30.0",
+    "date": "2026-11-01",
+    "title": "The day's story, as a comic"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.29.2",
+    "date": "2026-11-01",
+    "title": "The weather, back for real"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.29.1",
+    "date": "2026-11-01",
+    "title": "Where in the world"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.29.0",
+    "date": "2026-11-01",
+    "title": "Tiny lines, put to work"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.28.0",
+    "date": "2026-11-01",
+    "title": "Stories in your language"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.27.1",
+    "date": "2026-11-01",
+    "title": "LT means Lithuanian"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.27.0",
+    "date": "2026-11-01",
+    "title": "Learning you can watch"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.26.2",
+    "date": "2026-11-01",
+    "title": "Room for the sun"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.26.1",
+    "date": "2026-11-01",
+    "title": "Whole instructions"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.26.0",
+    "date": "2026-11-01",
+    "title": "Comments that notice things"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.15.1",
+    "date": "2026-10-31",
+    "title": "Room for the player"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.15.0",
+    "date": "2026-10-31",
+    "title": "Follow along as you listen"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.14.0",
+    "date": "2026-10-31",
+    "title": "Anonymous usage, if you agree"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.13.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.11.0",
+    "date": "2026-10-31",
+    "title": "Anonymous usage, if you agree"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.10.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.16.0",
+    "date": "2026-10-31",
+    "title": "The AI does what you say"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.15.0",
+    "date": "2026-10-31",
+    "title": "Anonymous usage, if you agree"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.14.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.8.0",
+    "date": "2026-10-31",
+    "title": {
+      "en": "Learns with your kid",
+      "lt": "Mokosi kartu su vaiku",
+      "es": "Aprende con tu hijo"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.7.0",
+    "date": "2026-10-31",
+    "title": {
+      "en": "Anonymous usage, if you agree",
+      "lt": "Anoniminė statistika, jei sutinkate",
+      "es": "Uso anónimo, si aceptas"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.6.0",
+    "date": "2026-10-31",
+    "title": {
+      "en": "Clearer Settings",
+      "lt": "Aiškesni nustatymai",
+      "es": "Ajustes más claros"
+    }
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.17.0",
+    "date": "2026-10-31",
+    "title": "Hear it, follow it"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.16.0",
+    "date": "2026-10-31",
+    "title": "Anonymous usage, if you agree"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.15.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.25.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.24.1",
+    "date": "2026-10-31",
+    "title": "Counted by name"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.24.0",
+    "date": "2026-10-31",
+    "title": "Night owl friendly"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.23.2",
+    "date": "2026-10-31",
+    "title": "Usage counts reach the project"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.22.0",
+    "date": "2026-10-31",
+    "title": "Anonymous usage, if you agree"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.21.0",
+    "date": "2026-10-31",
+    "title": "Clearer Settings"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.12.0",
+    "date": "2026-10-30",
+    "title": "See what AI can do"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.11.0",
+    "date": "2026-10-30",
+    "title": "Read it later"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.10.0",
+    "date": "2026-10-30",
+    "title": "Listen to whole articles"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.9.0",
+    "date": "2026-10-30",
+    "title": "Opens every time"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.13.0",
+    "date": "2026-10-30",
+    "title": "Opens every time"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.5.0",
+    "date": "2026-10-30",
+    "title": {
+      "en": "Opens every time",
+      "lt": "Atsidaro kiekvieną kartą",
+      "es": "Se abre siempre"
+    }
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.14.0",
+    "date": "2026-10-30",
+    "title": "A tidier portfolio"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.13.3",
+    "date": "2026-10-30",
+    "title": "Safer with your data"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.13.2",
+    "date": "2026-10-30",
+    "title": "AI, from the start"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.13.1",
+    "date": "2026-10-30",
+    "title": "No key, no AI"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.13.0",
+    "date": "2026-10-30",
+    "title": "An invitation to AI"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.12.0",
+    "date": "2026-10-30",
+    "title": "Checks that read your totals"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.11.0",
+    "date": "2026-10-30",
+    "title": "Privacy for demos"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.10.0",
+    "date": "2026-10-30",
+    "title": "Strategies, suggested and yours"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.9.0",
+    "date": "2026-10-30",
+    "title": "A clearer portfolio check"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.8.0",
+    "date": "2026-10-30",
+    "title": "Check against your broker"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.7.0",
+    "date": "2026-10-30",
+    "title": "Ideas you can judge"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.6.0",
+    "date": "2026-10-30",
+    "title": "All your money, one currency"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.5.0",
+    "date": "2026-10-30",
+    "title": "Your markets, your plans"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.4.1",
+    "date": "2026-10-30",
+    "title": "Opens every time"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.4.0",
+    "date": "2026-10-30",
+    "title": "Tap a stock, hear its news"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.3.0",
+    "date": "2026-10-30",
+    "title": "Hear the whole story"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.2.0",
+    "date": "2026-10-30",
+    "title": "Flash, at a glance"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.23.1",
+    "date": "2026-10-30",
+    "title": "Usage counts that arrive"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.23.0",
+    "date": "2026-10-30",
+    "title": "Help shape the app"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.22.0",
+    "date": "2026-10-30",
+    "title": "Post the day's story"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.21.0",
+    "date": "2026-10-30",
+    "title": "Sunshine while you wait"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.20.1",
+    "date": "2026-10-30",
+    "title": "Learn my style really reads your comments"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.20.0",
+    "date": "2026-10-30",
+    "title": "Comments that see the photos"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.19.0",
+    "date": "2026-10-30",
+    "title": "Stories with photos"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.18.0",
+    "date": "2026-10-30",
+    "title": "The day's story"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.17.0",
+    "date": "2026-10-30",
+    "title": "Route maps on every card"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.16.0",
+    "date": "2026-10-30",
+    "title": "Opens every time, and shows what AI adds"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.20.0",
+    "date": "2026-10-30",
+    "title": "Opens every time, and AI is one tap away"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.19.1",
+    "date": "2026-10-30",
+    "title": "Headline numbers as tiles"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.9.2",
+    "date": "2026-10-29",
+    "title": "No more black screen"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.9.1",
+    "date": "2026-10-29",
+    "title": "Opens every time"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.9.0",
+    "date": "2026-10-29",
+    "title": "Opens straight away"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.8.0",
+    "date": "2026-10-29",
+    "title": "Your top pick on the Home Screen"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.7.0",
+    "date": "2026-10-29",
+    "title": "Catch up in one tap"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.6.0",
+    "date": "2026-10-29",
+    "title": "Scan. Read. Rate."
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.5.0",
+    "date": "2026-10-29",
+    "title": "Updates you won't miss"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.4.0",
+    "date": "2026-10-29",
+    "title": "Natural AI voices"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.3.0",
+    "date": "2026-10-29",
+    "title": "Listen to your news"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.8.0",
+    "date": "2026-10-29",
+    "title": "Today at a glance"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.7.0",
+    "date": "2026-10-29",
+    "title": "Messages. Homework. Calm."
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.12.0",
+    "date": "2026-10-29",
+    "title": "Your week at a glance"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.11.0",
+    "date": "2026-10-29",
+    "title": "Your workout, live"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.11.0",
+    "date": "2026-10-29",
+    "title": "Pick. Lift. Log."
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.10.0",
+    "date": "2026-10-29",
+    "title": "Fewer mis-taps"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.9.0",
+    "date": "2026-10-29",
+    "title": "Train in your own order"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.8.0",
+    "date": "2026-10-29",
+    "title": "Easier to get around"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.7.2",
+    "date": "2026-10-29",
+    "title": "No more black screen"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.4.0",
+    "date": "2026-10-29",
+    "title": {
+      "en": "Stars on your Home Screen",
+      "lt": "Žvaigždės pagrindiniame ekrane",
+      "es": "Estrellas en tu pantalla de inicio"
+    }
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.3.0",
+    "date": "2026-10-29",
+    "title": {
+      "en": "Read. Match. Shine.",
+      "lt": "Skaityk. Rask. Spindėk.",
+      "es": "Lee. Elige. Brilla."
+    }
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.1.0",
+    "date": "2026-10-29",
+    "title": "Flash news, read to you"
+  },
+  {
+    "app": "stockit",
+    "name": "Stockit",
+    "version": "1.0.0",
+    "date": "2026-10-29",
+    "title": "Your stocks, explained"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.15.2",
+    "date": "2026-10-29",
+    "title": "Learns from more of your comments"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.15.1",
+    "date": "2026-10-29",
+    "title": "A simpler comment composer"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.15.0",
+    "date": "2026-10-29",
+    "title": "Comments that sound like you"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.14.0",
+    "date": "2026-10-29",
+    "title": "Your activities, on top"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.13.0",
+    "date": "2026-10-29",
+    "title": "Kudos at a glance"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.12.0",
+    "date": "2026-10-29",
+    "title": "Catch up. Cheer. Move on."
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.19.0",
+    "date": "2026-10-29",
+    "title": "VisionX on your Home Screen"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.18.0",
+    "date": "2026-10-29",
+    "title": "More room while you capture"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.17.1",
+    "date": "2026-10-29",
+    "title": "Launch screen, now shared"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.17.0",
+    "date": "2026-10-29",
+    "title": "Sees. Understands. Acts."
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.16.0",
+    "date": "2026-10-29",
+    "title": "Pick shortcuts, copy triggers"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.15.0",
+    "date": "2026-10-29",
+    "title": "Charts you can actually see"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.14.0",
+    "date": "2026-10-29",
+    "title": "Live, analyzing, analyzed: one row"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.2.0",
+    "date": "2026-10-28",
+    "title": "Built with"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.1.0",
+    "date": "2026-10-28",
+    "title": "Pull down to refresh"
+  },
+  {
+    "app": "blogpulse",
+    "name": "BlogPulse",
+    "version": "1.0.0",
+    "date": "2026-10-28",
+    "title": "Your tech blogs, sorted and summarised"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.6.0",
+    "date": "2026-10-28",
+    "title": "Make it yours"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.5.0",
+    "date": "2026-10-28",
+    "title": "Ask with Claude or OpenAI"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.7.1",
+    "date": "2026-10-28",
+    "title": "A tidier header"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.7.0",
+    "date": "2026-10-28",
+    "title": "Settings, your way"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.6.0",
+    "date": "2026-10-28",
+    "title": "Your AI coach, Claude or OpenAI"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.2.0",
+    "date": "2026-10-28",
+    "title": {
+      "en": "Make it yours",
+      "lt": "Pritaikyk sau",
+      "es": "A tu manera"
+    }
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.11.1",
+    "date": "2026-10-28",
+    "title": "Pace at a glance"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.11.0",
+    "date": "2026-10-28",
+    "title": "Peek, then dive in"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.10.0",
+    "date": "2026-10-28",
+    "title": "Make it yours"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.9.1",
+    "date": "2026-10-28",
+    "title": "Claude or OpenAI, plus a settings fix"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.9.0",
+    "date": "2026-10-28",
+    "title": "Claude or OpenAI, your choice"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.8.2",
+    "date": "2026-10-28",
+    "title": "Clearer settings errors"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.13.0",
+    "date": "2026-10-28",
+    "title": "See the analysis happen"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.12.0",
+    "date": "2026-10-28",
+    "title": "Send your shortcuts everything"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.11.0",
+    "date": "2026-10-28",
+    "title": "Pause, follow along, see it drawn"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.10.0",
+    "date": "2026-10-28",
+    "title": "Watch it live, keep every session"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.9.1",
+    "date": "2026-10-28",
+    "title": "AI settings opens on top"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.9.0",
+    "date": "2026-10-28",
+    "title": "Settings, your way"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.8.0",
+    "date": "2026-10-28",
+    "title": "Claude joins OpenAI and Apple Intelligence"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.4.0",
+    "date": "2026-10-27",
+    "title": "Never miss an update"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.5.0",
+    "date": "2026-10-27",
+    "title": "Never miss an update"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.4.0",
+    "date": "2026-10-27",
+    "title": "Your next workout in one tap"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.1.0",
+    "date": "2026-10-27",
+    "title": {
+      "en": "Never miss an update",
+      "lt": "Nepraleisk nė vieno atnaujinimo",
+      "es": "No te pierdas ninguna novedad"
+    }
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.8.1",
+    "date": "2026-10-27",
+    "title": "Tidier header"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.8.0",
+    "date": "2026-10-27",
+    "title": "Settings, right in the app"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.7.0",
+    "date": "2026-10-27",
+    "title": "Comments in your mood"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.6.0",
+    "date": "2026-10-27",
+    "title": "Never miss an update"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.5.0",
+    "date": "2026-10-27",
+    "title": "Kudos to everyone, with style"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.7.0",
+    "date": "2026-10-27",
+    "title": "Never miss an update"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.3.0",
+    "date": "2026-10-26",
+    "title": "See your progress"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.2.0",
+    "date": "2026-10-26",
+    "title": "Meet your AI coach"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.6.0",
+    "date": "2026-10-26",
+    "title": "Triggers for repeated moments"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.5.0",
+    "date": "2026-10-26",
+    "title": "Triggers in step with photos"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.4.0",
+    "date": "2026-10-26",
+    "title": "See what the AI sees"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.3.1",
+    "date": "2026-10-26",
+    "title": "Apple Intelligence, hands-free"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.3.0",
+    "date": "2026-10-26",
+    "title": "Better instructions in one tap"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.2.0",
+    "date": "2026-10-26",
+    "title": "Zoom while capturing"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.1.0",
+    "date": "2026-10-26",
+    "title": "Say it your way"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.3.0",
+    "date": "2026-10-25",
+    "title": "Know the moment something's new"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.2.1",
+    "date": "2026-10-25",
+    "title": "A tidier Today screen"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.2.0",
+    "date": "2026-10-25",
+    "title": "Ask knows everything, and remembers"
+  },
+  {
+    "app": "visionx",
+    "name": "VisionX",
+    "version": "1.0.0",
+    "date": "2026-10-25",
+    "title": "Your iPhone as a smart camera"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.1.0",
+    "date": "2026-10-23",
+    "title": "Ask about the school week"
+  },
+  {
+    "app": "dienynas-plus",
+    "name": "Dienynas+",
+    "version": "1.0.0",
+    "date": "2026-10-23",
+    "title": "First release"
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.1.0",
+    "date": "2026-10-21",
+    "title": "Safer training, more equipment"
+  },
+  {
+    "app": "reading-stars",
+    "name": "Reading Stars",
+    "version": "1.0.0",
+    "date": "2026-10-21",
+    "title": {
+      "en": "Reading Stars is here",
+      "lt": "Skaitymo žvaigždės jau čia",
+      "es": "Llega Estrellas lectoras"
+    }
+  },
+  {
+    "app": "go2fgym",
+    "name": "Go2FGym",
+    "version": "1.0.0",
+    "date": "2026-10-20",
+    "title": "Your home gym coach"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.4.0",
+    "date": "2026-10-20",
+    "title": "A proper photo viewer"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.3.0",
+    "date": "2026-10-19",
+    "title": "Stable comments"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.2.0",
+    "date": "2026-10-18",
+    "title": "Widget and details"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.1.0",
+    "date": "2026-10-16",
+    "title": "Who's waiting for kudos"
+  },
+  {
+    "app": "strava-daily-digest",
+    "name": "Strava Daily Digest",
+    "version": "1.0.0",
+    "date": "2026-10-16",
+    "title": "First public release"
+  }
+]
