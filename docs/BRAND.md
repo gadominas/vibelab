@@ -8,7 +8,7 @@
 
 **Vibed apps.** Two words and a full stop. It shortens the owner's brief, "a vibed apps", and is open to change.
 
-*Vibed* means made in conversation with AI coding agents: an idea described in plain words, built, used and refined until it feels right. The site says this once, on the About page. Everywhere else the apps speak for themselves.
+*Vibed* means made in conversation with AI coding agents: an idea described in plain words, built, used and refined until it feels right. The site says this once, at the top of How it's made. Everywhere else the apps speak for themselves.
 
 ## What VibeLab is
 

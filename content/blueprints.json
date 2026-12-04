@@ -1,0 +1,551 @@
+{
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "about": {
+        "what": "The rules that keep the app opening on any iPhone.",
+        "does": "Uses iCloud only when this iPhone has it, keeps data on the phone otherwise, and checks the Keychain before reading from it.",
+        "drives": "Where the app keeps its data, the widget, the installer and in-app updates.",
+        "why": "A new phone, one without iCloud or one with nothing saved yet still opens the app, instead of stopping with an error."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.0.2",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.0.2",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.0.2",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.0.2",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.0.2",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.0.2",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.0.2",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.0.2",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.0.2",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "about": {
+        "what": "The way the app offers and installs its own new versions.",
+        "does": "When the app opens it checks for a newer version, shows its three best features, and installs it with Update now; Later waits two days.",
+        "drives": "The update sheet, Settings › Updates and the installer.",
+        "why": "Fixes and features reach you without reinstalling by hand, and the app only replaces itself with a checked, newer copy."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.1.1",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.1.1",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.1.1",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.1.1",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.1.1",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.1.1",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.1.1",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.1.1",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.1.1",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "about": {
+        "what": "The shared Settings sheet every app has.",
+        "does": "Keeps the app's look, behaviour and limits in one place; changes apply at once and survive updates.",
+        "drives": "Appearance (colours, layout, text size, font), the app's own choices, Updates, every adjustable value, and this Built with list.",
+        "why": "Nobody edits code to change a setting, and every app is set up the same familiar way."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "2.0.1",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "2.0.1",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "2.0.1",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "2.0.1",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "2.0.1",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "2.0.1",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "2.0.1",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "2.0.1",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "2.0.1",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "about": {
+        "what": "How the app connects to Claude or OpenAI.",
+        "does": "Keeps your key in the iPhone Keychain, lets you pick the provider and model, tests the connection and counts the tokens each feature uses.",
+        "drives": "Settings › AI settings, every AI feature, and the ✦ AI label on everything AI wrote.",
+        "why": "Your key goes only to its own provider, you can see what AI uses, and the app still works without a key."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.0.2",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.0.2",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.0.2",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.0.2",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.0.2",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.0.2",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.0.2",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.0.2",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.0.2",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "about": {
+        "what": "The branded screen the app opens on.",
+        "does": "Shows the app's logo, name and tagline for about two and a half seconds; a tap skips it, and Reduce Motion keeps it still.",
+        "drives": "The first moment after the app opens, with the same logo as the icon and the widget.",
+        "why": "The app starts the same recognisable way every time while its page gets ready behind the screen, and the screen can never get stuck."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.0.2",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.0.2",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.0.2",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.0.2",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.0.2",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.0.2",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.0.2",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.0.2",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.0.2",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.2.1",
+      "about": {
+        "what": "The shared design for the app's Home Screen and Lock Screen widgets.",
+        "does": "Draws the app's logo and name, one headline figure or title, a few rows and an updated line, from the app's own data.",
+        "drives": "Every widget size, the Lock Screen versions, and the widget's settings.",
+        "why": "Widgets name their app, look like one family, say when their data is old, and never show a script error."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.1.1",
+          "since": "1.22.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.1.1",
+          "since": "1.38.2"
+        },
+        {
+          "app": "stockit",
+          "version": "1.1.1",
+          "since": "1.27.2"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.1.1",
+          "since": "1.14.4"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.2.1",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.1.1",
+          "since": "1.23.5"
+        },
+        {
+          "app": "vintly",
+          "version": "1.1.1",
+          "since": "1.4.1"
+        },
+        {
+          "app": "grillit",
+          "version": "1.2.1",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.1.1",
+          "since": "1.17.2"
+        }
+      ]
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "about": {
+        "what": "A short card that shows what AI adds to this app.",
+        "does": "While no AI key is set, it names three things AI can do here and takes you straight to adding a key; it comes back every few days at most, and Don't remind me again ends it.",
+        "drives": "The invitation at launch, and the hand-over to Settings › AI settings.",
+        "why": "Features that need a key are hidden without one, so they are easy to miss; this shows them without nagging or covering anything else."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.2.2",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.2.2",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.2.2",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.2.2",
+          "since": "1.15.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.2.2",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.2.2",
+          "since": "1.5.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.2.2",
+          "since": "1.0.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.2.2",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "audio-playback",
+      "name": "Sound in silent mode",
+      "version": "1.0.2",
+      "about": {
+        "what": "The rule that lets sound you asked for play with the Ring/Silent switch on.",
+        "does": "While the app reads, speaks or plays a sound you started, it tells iOS it is a media player, and gives sound back to other apps when it stops.",
+        "drives": "Reading aloud, spoken words, timer beeps and any other sound the app makes.",
+        "why": "Without it, iOS silently mutes the app while it looks as if it is playing."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.0.2",
+          "since": "1.23.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.0.2",
+          "since": "1.28.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.0.2",
+          "since": "1.19.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.0.2",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "read-aloud",
+      "name": "Read aloud",
+      "version": "1.2.4",
+      "about": {
+        "what": "The shared way the app reads text aloud, with an optional reader for articles.",
+        "does": "Reads posts, summaries or stories with an iPhone or AI voice, highlights the sentence being read, and shows how much is left.",
+        "drives": "The Listen buttons, the player at the bottom, the text view, the reader and Settings › Listening.",
+        "why": "You can listen hands-free and always know what is being read, from where, and for how long."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.2.4",
+          "since": "1.23.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.2.4",
+          "since": "1.28.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.0.1",
+          "since": "1.9.0"
+        }
+      ]
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "about": {
+        "what": "Optional, anonymous counts of which features get used.",
+        "does": "Only after you say yes, it sends counts and fixed choices, never names, text, links or keys; turning it off stops sending and forgets the install ID.",
+        "drives": "The one-time question on the main page and Settings › Privacy.",
+        "why": "It shows what to improve next without collecting anything personal."
+      },
+      "apps": [
+        {
+          "app": "blogpulse",
+          "version": "1.1.1",
+          "since": "1.23.0"
+        },
+        {
+          "app": "strava-daily-digest",
+          "version": "1.1.1",
+          "since": "1.44.0"
+        },
+        {
+          "app": "stockit",
+          "version": "1.1.1",
+          "since": "1.28.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.1.1",
+          "since": "1.15.0"
+        },
+        {
+          "app": "reading-stars",
+          "version": "1.1.1",
+          "since": "1.19.0"
+        },
+        {
+          "app": "visionx",
+          "version": "1.1.1",
+          "since": "1.24.0"
+        },
+        {
+          "app": "vintly",
+          "version": "1.1.1",
+          "since": "1.5.0"
+        },
+        {
+          "app": "go2fgym",
+          "version": "1.1.1",
+          "since": "1.18.0"
+        }
+      ]
+    },
+    {
+      "id": "pull-to-refresh",
+      "name": "Pull to refresh",
+      "version": "1.1.0",
+      "about": {
+        "what": "Pull the screen down from the top to load the latest data, as in any iPhone app.",
+        "does": "A small pill follows your finger, says when to let go, spins while the app fetches, and goes away once the new data is on screen.",
+        "drives": "The app's main screens; never a sheet, the launch screen, or a task that mustn't be interrupted.",
+        "why": "Without it you'd have to find a refresh button every time you want to check for something new."
+      },
+      "apps": [
+        {
+          "app": "stockit",
+          "version": "1.1.0",
+          "since": "1.29.0"
+        },
+        {
+          "app": "dienynas-plus",
+          "version": "1.1.0",
+          "since": "1.16.0"
+        },
+        {
+          "app": "grillit",
+          "version": "1.1.0",
+          "since": "1.5.2"
+        }
+      ]
+    }
+  ],
+  "outside": [
+    "wall-runner",
+    "insomnia"
+  ]
+}

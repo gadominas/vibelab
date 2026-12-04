@@ -265,6 +265,73 @@
       "title": "Your home gym coach"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/Go2FGym/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/Go2FGym/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/Go2FGym/assets/media/promo.vtt",
+    "duration": 59,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Dovydas plans and logs his leg day in a minute",
+    "label": "Dovydas loads the legs, glutes and core plates; Go2FGym's AI coach builds a squat-day workout, a photo demo shows a Romanian deadlift, he logs a set and a rest timer starts, and the coach's review of his last workout says legs come next",
+    "note": "Go2FGym's real screens, recorded in the Scriptable emulator with an invented training history and the AI coach's answers scripted. The voice is synthetic. Not medical or coaching advice: AI suggestions can be wrong. Not affiliated with Strava, Anthropic or OpenAI."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.18.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.18.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.18.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.18.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.18.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.17.2"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.18.0"
+    },
+    {
+      "id": "audio-playback",
+      "name": "Sound in silent mode",
+      "version": "1.0.2",
+      "since": "1.18.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.18.0"
+    }
+  ],
   "assets": {
     "icon": "apps/go2fgym/icon.png",
     "banner": "apps/go2fgym/banner.png"

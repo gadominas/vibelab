@@ -353,6 +353,73 @@
       }
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/Reading-Stars/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/Reading-Stars/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/Reading-Stars/assets/media/promo.vtt",
+    "duration": 62,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Daiva's kids read for their pocket money",
+    "label": "Ema reads a word and taps the right picture for a token, Jonas taps too fast and loses one, the leaderboard, then their mum Daiva opens the parent zone with her PIN and pays Ema out from the budget",
+    "note": "Reading Stars' real screens, recorded in the Scriptable emulator with invented players, money and PIN, and seeded rounds. The voice is synthetic. The app only keeps the numbers: it never moves real money. Not affiliated with Scriptable or Apple."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.19.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.19.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.19.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.19.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.19.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.2.1",
+      "since": "1.19.0"
+    },
+    {
+      "id": "audio-playback",
+      "name": "Sound in silent mode",
+      "version": "1.0.2",
+      "since": "1.19.0"
+    },
+    {
+      "id": "read-aloud",
+      "name": "Read aloud",
+      "version": "1.0.1",
+      "since": "1.9.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.19.0"
+    }
+  ],
   "assets": {
     "icon": "apps/reading-stars/icon.png",
     "banner": "apps/reading-stars/banner.png"

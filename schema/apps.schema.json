@@ -4,33 +4,62 @@
   "title": "VibeLab app registry (catalog/apps.json)",
   "description": "The one hand-edited list of VibeLab projects. Holds only what cannot be read from a project's own repository. Everything else is harvested by tools/sync.mjs into content/.",
   "type": "object",
-  "required": ["owner", "categories", "apps"],
+  "required": [
+    "owner",
+    "categories",
+    "apps"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "owner": { "type": "string", "description": "GitHub owner of the project repositories." },
+    "$schema": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string",
+      "description": "GitHub owner of the project repositories."
+    },
     "categories": {
       "type": "array",
       "description": "Shelves on the site, in display order.",
       "items": {
         "type": "object",
-        "required": ["id", "label"],
+        "required": [
+          "id",
+          "label"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-          "label": { "type": "string" }
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "label": {
+            "type": "string"
+          }
         }
       }
     },
     "apps": {
       "type": "array",
-      "items": { "$ref": "#/$defs/app" }
+      "items": {
+        "$ref": "#/$defs/app"
+      }
     }
   },
   "$defs": {
     "app": {
       "type": "object",
-      "required": ["id", "kind", "dir", "repo", "branch", "visibility", "status", "category", "order"],
+      "required": [
+        "id",
+        "kind",
+        "dir",
+        "repo",
+        "branch",
+        "visibility",
+        "status",
+        "category",
+        "order"
+      ],
       "additionalProperties": false,
       "properties": {
         "id": {
@@ -39,23 +68,55 @@
           "description": "Stable slug: the page URL (/apps/<id>/) and the snapshot file name. Never change it once listed."
         },
         "kind": {
-          "enum": ["scriptable", "web", "macos", "ios", "mobile", "concept"],
+          "enum": [
+            "scriptable",
+            "web",
+            "macos",
+            "ios",
+            "mobile",
+            "concept"
+          ],
           "description": "scriptable: harvested from docs/site/*.json, releases.json and the script. Every other kind needs a copy block."
         },
-        "dir": { "type": "string", "description": "Folder name of the local clone inside $VIBELAB_SOURCES." },
-        "repo": { "type": "string", "pattern": "^[^/]+/[^/]+$", "description": "owner/name exactly as on GitHub (case matters for URLs: gadominas/StockIt)." },
-        "branch": { "type": "string", "description": "The branch the product site deploys from (Tamo- uses master)." },
-        "script": { "type": "string", "description": "Scriptable only: the script file at the repository root, holding const VERSION." },
+        "dir": {
+          "type": "string",
+          "description": "Folder name of the local clone inside $VIBELAB_SOURCES."
+        },
+        "repo": {
+          "type": "string",
+          "pattern": "^[^/]+/[^/]+$",
+          "description": "owner/name exactly as on GitHub (case matters for URLs: gadominas/StockIt)."
+        },
+        "branch": {
+          "type": "string",
+          "description": "The branch the product site deploys from (Tamo- uses master)."
+        },
+        "script": {
+          "type": "string",
+          "description": "Scriptable only: the script file at the repository root, holding const VERSION."
+        },
         "visibility": {
-          "enum": ["public", "private"],
+          "enum": [
+            "public",
+            "private"
+          ],
           "description": "Of the source repository. Private projects are never harvested, linked or listed."
         },
         "status": {
-          "enum": ["listed", "unlisted"],
+          "enum": [
+            "listed",
+            "unlisted"
+          ],
           "description": "listed: on the site. unlisted: harvested (when public) but not shown, a candidate."
         },
-        "category": { "type": "string", "description": "One of categories[].id." },
-        "order": { "type": "integer", "description": "Position on the site, ascending. Leave gaps of 10." },
+        "category": {
+          "type": "string",
+          "description": "One of categories[].id."
+        },
+        "order": {
+          "type": "integer",
+          "description": "Position on the site, ascending. Leave gaps of 10."
+        },
         "site": {
           "type": "string",
           "format": "uri",
@@ -66,8 +127,18 @@
           "additionalProperties": false,
           "description": "Source paths inside the clone. Defaults: docs/icon-1024.png and docs/banner.png. null means the project has none.",
           "properties": {
-            "icon": { "type": ["string", "null"] },
-            "banner": { "type": ["string", "null"] }
+            "icon": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "banner": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
           }
         },
         "copy": {
@@ -75,16 +146,81 @@
           "additionalProperties": false,
           "description": "Editorial fields. Required for every kind except scriptable; for scriptable apps each field present here overrides the harvested one.",
           "properties": {
-            "name": { "type": "string" },
-            "accent": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-            "headline": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 3 },
-            "sentence": { "type": "string" },
-            "benefit": { "type": "string" },
-            "facts": { "type": "array", "items": { "type": "string" } },
-            "description": { "type": "string" }
+            "name": {
+              "type": "string"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$"
+            },
+            "headline": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 3
+            },
+            "sentence": {
+              "type": "string"
+            },
+            "benefit": {
+              "type": "string"
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "description": {
+              "type": "string"
+            }
           }
         },
-        "notes": { "type": "string", "description": "For maintainers: where hand-written copy came from, why something is unlisted. Never shown on the site." }
+        "film": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "video"
+          ],
+          "description": "Non-Scriptable apps only: the video VibeLab plays. Paths are relative to the clone and to the product site root (the same for a site served from the repository root). Scriptable apps' films are found by sync (docs/media/promo.mp4, docs/site/promo.js).",
+          "properties": {
+            "video": {
+              "type": "string",
+              "description": "An MP4, e.g. assets/video/mega-flight-demo.mp4"
+            },
+            "poster": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "captions": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "A WebVTT file"
+            },
+            "headline": {
+              "type": "string",
+              "description": "The film's line under the player, from the app's own words"
+            },
+            "label": {
+              "type": "string",
+              "description": "What the film shows, for screen readers"
+            },
+            "note": {
+              "type": "string",
+              "description": "What the film is: recorded how, with what data, which voice"
+            }
+          }
+        },
+        "notes": {
+          "type": "string",
+          "description": "For maintainers: where hand-written copy came from, why something is unlisted. Never shown on the site."
+        }
       }
     }
   }

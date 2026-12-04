@@ -1,6 +1,6 @@
 # VibeLab
 
-**Vibed apps.** One calm, joyful home for every app I've vibed: small iPhone apps for Scriptable, browser games for kids, and whatever comes next. Each app keeps its own repository and product site. VibeLab is the shelf they sit on, and it rebuilds itself from the apps.
+**Vibed apps.** [vibelab.page](https://vibelab.page/): one calm, joyful home for every app I've vibed: small iPhone apps for Scriptable, browser games for kids, and whatever comes next. Each app keeps its own repository and product site. VibeLab is the shelf they sit on: watch any app's one-minute film right there, then go on to its site. It rebuilds itself from the apps.
 
 ## How it works
 
@@ -44,21 +44,25 @@ vibelab/
 │   ├── apps/<id>.json       ← one snapshot per app
 │   ├── apps/<id>/           ← its icon and banner
 │   ├── catalog.json         ← listed apps, shelves, lab stats
-│   └── releases.json        ← every release, newest first
+│   ├── releases.json        ← every release, newest first
+│   └── blueprints.json      ← the shared building blocks and who uses them
 ├── tools/
 │   ├── sync.mjs             ← harvest the apps into content/
 │   └── check.mjs            ← JSON, links, paths, snapshots
-├── site/styles/tokens.css   ← every colour, size and timing
+├── site/
+│   ├── site.json            ← the site's URL (https://vibelab.page/) and base path
+│   └── styles/tokens.css    ← every colour, size and timing
 └── docs/
     ├── BRAND.md             ← name, tagline, voice, the palette mark
     ├── DESIGN.md            ← Scandinavian, minimal, joyful: the rules
     ├── SITE-SPEC.md         ← pages, stack, deploy, acceptance
-    └── DATA.md              ← registry, snapshots, sync and its warnings
+    ├── DATA.md              ← registry, snapshots, sync and its warnings
+    └── DEPLOY.md            ← vibelab.page: GitHub Pages and Cloudflare DNS
 ```
 
 ## Status
 
 - **Phase 1, done:** registry, sync, content for every public app, brand, design system, site spec, agent instructions.
-- **Phase 2, next:** the site itself (`tools/build.mjs`, pages, fonts, deploy), built to [docs/SITE-SPEC.md](docs/SITE-SPEC.md).
+- **Phase 2, next:** the site itself (`tools/build.mjs`, pages, the film player, fonts, deploy), built to [docs/SITE-SPEC.md](docs/SITE-SPEC.md) and served at vibelab.page ([docs/DEPLOY.md](docs/DEPLOY.md)).
 
 Clones live next to this repository in `../github_gadominas/` by default; set `VIBELAB_SOURCES` to read them from elsewhere.

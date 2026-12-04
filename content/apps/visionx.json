@@ -240,6 +240,67 @@
       "title": "Your iPhone as a smart camera"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/VisionX/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/VisionX/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/VisionX/assets/media/promo.vtt",
+    "duration": 62,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Rasa's gate opens for her guests, by itself",
+    "label": "Rasa sets up an old iPhone facing her guesthouse gate: she tells VisionX in plain words what to look for, adds a trigger, and when a guest's car pulls up VisionX reads its plate, finds it on her list and runs her Open Gate shortcut",
+    "note": "VisionX's real screens, recorded in the Scriptable emulator with drawn sample photos and the AI's answers scripted. The voice is synthetic. Convenience, not security: a plate can be copied or misread. Not affiliated with Apple, Anthropic, OpenAI or Scriptable."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.24.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.24.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.24.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.24.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.24.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.23.5"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.24.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.24.0"
+    }
+  ],
   "assets": {
     "icon": "apps/visionx/icon.png",
     "banner": "apps/visionx/banner.png"

@@ -10,7 +10,8 @@
     "vintly",
     "grillit",
     "go2fgym",
-    "wall-runner"
+    "wall-runner",
+    "insomnia"
   ],
   "categories": [
     {
@@ -46,12 +47,21 @@
         "go2fgym",
         "wall-runner"
       ]
+    },
+    {
+      "id": "little-tools",
+      "label": "Little tools",
+      "apps": [
+        "insomnia"
+      ]
     }
   ],
   "stats": {
-    "apps": 10,
+    "apps": 11,
     "releases": 313,
     "since": "2026-10-16",
-    "lastRelease": "2026-12-03"
+    "lastRelease": "2026-12-03",
+    "films": 10,
+    "blueprints": 11
   }
 }

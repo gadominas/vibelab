@@ -135,6 +135,67 @@
       "title": "Snap it, list it"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/Vintly/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/Vintly/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/Vintly/assets/media/promo.vtt",
+    "duration": 60,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Jonas sells a jacket in a minute",
+    "label": "Jonas photographs a denim jacket, sneakers and a teapot; Vintly sorts the photos, removes the background, writes and prices the listing, and posts it on Vinted",
+    "note": "Vintly's real screens, recorded in the Scriptable emulator with sample items and scripted AI answers. The voice is synthetic. Not affiliated with Vinted."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.5.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.5.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.5.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.5.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.5.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.4.1"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.5.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.5.0"
+    }
+  ],
   "assets": {
     "icon": "apps/vintly/icon.png",
     "banner": "apps/vintly/banner.png"

@@ -162,7 +162,15 @@
         ],
         "description": "Body-controlled browser games for kids. A phone or laptop camera reads how you move; everything runs in one browser tab."
       },
-      "notes": "No header.json: copy taken from README.md and index.html (h1, meta description). Accent from the landing page's palette."
+      "film": {
+        "video": "assets/video/mega-flight-demo.mp4",
+        "poster": "assets/video/mega-flight-demo-poster.jpg",
+        "captions": "assets/video/mega-flight-demo.en.vtt",
+        "headline": "Mega Flight Simulator: how to play",
+        "label": "The how-to-play video for Mega Flight Simulator, Wall Runner's stork flying game",
+        "note": "A how-to-play video for kids, with captions."
+      },
+      "notes": "No header.json: copy taken from README.md and index.html (h1, meta description). Accent from the landing page's palette. Film: the Mega Flight Simulator how-to-play video, words from README.md."
     },
     {
       "id": "insomnia",
@@ -171,7 +179,7 @@
       "repo": "gadominas/Insomnia",
       "branch": "main",
       "visibility": "public",
-      "status": "unlisted",
+      "status": "listed",
       "category": "little-tools",
       "order": 110,
       "copy": {

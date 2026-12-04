@@ -128,6 +128,67 @@
       "title": "Get your ideas grilled"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/GrillIt/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/GrillIt/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/GrillIt/assets/media/promo.vtt",
+    "duration": 57,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Alex pitches an idea in a minute",
+    "label": "Alex writes a rough idea for a backend guild; GrillIt asks him three questions, writes it up from his answers, and he posts it to his team",
+    "note": "GrillIt's real screens, recorded in the Scriptable emulator with an invented team and the AI's answers scripted. The voice is synthetic. Not affiliated with Anthropic, OpenAI or Cloudflare."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.0.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.0.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.0.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.0.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.0.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.2.1",
+      "since": "1.0.0"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.0.0"
+    },
+    {
+      "id": "pull-to-refresh",
+      "name": "Pull to refresh",
+      "version": "1.1.0",
+      "since": "1.5.2"
+    }
+  ],
   "assets": {
     "icon": "apps/grillit/icon.png",
     "banner": "apps/grillit/banner.png"

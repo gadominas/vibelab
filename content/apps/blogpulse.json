@@ -235,6 +235,79 @@
       "title": "Your tech blogs, sorted and summarised"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/BlogPulse/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/BlogPulse/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/BlogPulse/assets/media/promo.vtt",
+    "duration": 62,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Marius catches up on his blogs in a minute",
+    "label": "Marius opens BlogPulse: new posts from his blogs grouped by day and summarised; he opens a TL;DR in place, rates the post three stars, reads the Story that blends the latest posts, and listens to it",
+    "note": "BlogPulse's real screens, recorded in the Scriptable emulator. The blog names come from the app's built-in list; the posts, summaries and story are invented, with the AI's answers scripted. The voice is synthetic. Not affiliated with Feedly, Anthropic, OpenAI or any blog shown."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.23.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.23.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.23.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.23.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.23.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.22.0"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.23.0"
+    },
+    {
+      "id": "audio-playback",
+      "name": "Sound in silent mode",
+      "version": "1.0.2",
+      "since": "1.23.0"
+    },
+    {
+      "id": "read-aloud",
+      "name": "Read aloud",
+      "version": "1.2.4",
+      "since": "1.23.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.23.0"
+    }
+  ],
   "assets": {
     "icon": "apps/blogpulse/icon.png",
     "banner": "apps/blogpulse/banner.png"

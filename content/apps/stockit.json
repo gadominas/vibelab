@@ -301,6 +301,85 @@
       "title": "Your stocks, explained"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/StockIt/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/StockIt/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/StockIt/assets/media/promo.vtt",
+    "duration": 63,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Rūta keeps up with her stocks in a minute",
+    "label": "Rūta opens Stockit on her money in euros, reads the day's briefing and NVIDIA's story, turns a headline into a TL;DR in Flash, and opens the portfolio assessment",
+    "note": "Stockit's real screens, recorded in the Scriptable emulator with an invented portfolio, invented prices and headlines, and the AI's answers scripted. The voice is synthetic. Not financial advice. Not affiliated with Yahoo, Google, StockTwits, Finnhub, Quiver Quantitative, Anthropic or OpenAI."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.28.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.28.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.28.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.28.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.28.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.27.2"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.28.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.28.0"
+    },
+    {
+      "id": "audio-playback",
+      "name": "Sound in silent mode",
+      "version": "1.0.2",
+      "since": "1.28.0"
+    },
+    {
+      "id": "read-aloud",
+      "name": "Read aloud",
+      "version": "1.2.4",
+      "since": "1.28.0"
+    },
+    {
+      "id": "pull-to-refresh",
+      "name": "Pull to refresh",
+      "version": "1.1.0",
+      "since": "1.29.0"
+    }
+  ],
   "assets": {
     "icon": "apps/stockit/icon.png",
     "banner": "apps/stockit/banner.png"

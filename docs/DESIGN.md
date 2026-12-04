@@ -51,13 +51,14 @@ Every app's accent (`accent` in its snapshot) is bright and made for a dark grou
 - Max width `--page-max` (1200px), side padding `--gutter`. Content left-aligned; only the home hero may centre.
 - App grid: 3 columns from 1024px, 2 from 640px, 1 below. Gap `--s-5`.
 - Responsive from 360px wide, with no sideways scroll. Grid children get `min-width: 0`.
+- **Phones first:** on a phone the home hero (headline, stats line, palette) stays within about 60% of the first screen, so the first app tiles show without scrolling.
 
 ## Components
 
-**Top bar.** Palette mark and wordmark left; Apps, Lab log, About right. Sticky, `--paper` at 85% with backdrop blur; a hairline appears once the page scrolls.
+**Top bar.** Palette mark and wordmark left; Apps, Lab log, How it's made right. Sticky, `--paper` at 85% with backdrop blur; a hairline appears once the page scrolls.
 
-**App tile** (`data-app`, links to `/apps/<id>/`; the whole tile is one link):
-icon 64px (`--r-icon`); name in display 600; headline beats inline in `--ink-2`; `benefit` as one line; a meta row with platform chip, version and "updated <relative date>" in `--muted`. Flat `--surface`, `--line` border, `--r-md`. On hover or focus the background warms to `--accent-wash`, the icon lifts 2px, and `--shadow-lift` appears (`--t-fast`, `--ease`).
+**App tile** (`data-app`; the app's name is the link to `/apps/<id>/`, stretched over the whole tile with a pseudo-element, so the Watch button can sit above it as its own `<button>`):
+icon 64px (`--r-icon`); name in display 600; headline beats inline in `--ink-2`; `benefit` as one line; a meta row with platform chip, version and "updated 29 Nov 2026" in `--muted` (absolute dates only: the site is rebuilt by hand, so "3 days ago" would go stale). A **Watch** button sits on the tile when the app has a film (see Film player); it is its own button, not part of the tile's link. Flat `--surface`, `--line` border, `--r-md`. On hover or focus the background warms to `--accent-wash`, the icon lifts 2px, and `--shadow-lift` appears (`--t-fast`, `--ease`).
 
 **Fresh tile.** The app with the newest release spans two columns on desktop, showing its banner and its latest release's three highlights. The data decides it (`content/releases.json[0]`), never an editor.
 
@@ -69,12 +70,14 @@ icon 64px (`--r-icon`); name in display 600; headline beats inline in `--ink-2`;
 
 **Buttons.** Primary: `--fjord` fill, `--on-fjord` text, `--r-sm`, 44px tall minimum. Secondary: `--line` border, `--ink` text. Labels say where they go: "Open the BlogPulse site", "Source on GitHub", with no trailing arrows.
 
+**Film player.** A `<dialog>` on a `--ink` backdrop at 70%, holding a `--surface` sheet with `--r-lg` corners: the 16:9 film on the left at up to 760px wide, with the app's icon, name, headline beats, the film's story line and the two buttons beside it (stacked under the film on phones, where the sheet goes full-screen). The sheet is scoped to the app (`data-app`): a 4px accent rule along its top edge is the only accent. The Watch button is secondary style with a small play triangle drawn in CSS, labelled "Watch, 1 min". Opening it scales the sheet from 96% to 100% while the backdrop fades (`--t-base`, `--ease`); closing reverses it. Under Reduce Motion it simply appears. Captions use the browser's own rendering.
+
 **Release row.** Date (`--muted`, tabular figures), app icon at 24px, app name, version, title. Scoped with `data-app`, with a 3px accent rule on the left.
 
 ## Motion
 
 - **The one moment (home):** the palette squares drop into the mark one by one (40ms stagger, `--ease-spring`, `--t-slow`), then the headline settles. It plays once per visit.
-- **Answering motion:** tile hover, chip selection, copy confirmations. `--t-fast` or `--t-base`, `--ease`.
+- **Answering motion:** tile hover, chip selection, the film player opening and closing. `--t-fast` or `--t-base`, `--ease`.
 - Sections appear without scroll-triggered entrances.
 - Under `prefers-reduced-motion` every duration is 0 (in the tokens) and the palette appears already assembled.
 
@@ -94,4 +97,4 @@ These mark a page as template-made. Each comes with what VibeLab does instead:
 
 ## Quality floor
 
-Visible `:focus-visible` rings (2px `--fjord`, 2px offset), a skip link, real `<a>` and `<button>` elements, `alt` on every image (the app's name and what the picture shows), `width` and `height` on every `<img>`, lazy loading below the fold, Lighthouse accessibility 100. No third-party request of any kind: no fonts, analytics, trackers or embeds.
+Visible `:focus-visible` rings (2px `--fjord`, 2px offset), a skip link, real `<a>` and `<button>` elements, `alt` on every image (the app's name and what the picture shows), `width` and `height` on every `<img>`, lazy loading below the fold, Lighthouse accessibility 100. Requests go only to the site itself and the lab's own product sites (films, their posters and captions): no fonts, analytics, trackers or embeds from anywhere else.

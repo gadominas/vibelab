@@ -26,6 +26,8 @@
   "releaseCount": 0,
   "latest": null,
   "releases": [],
+  "film": null,
+  "blueprints": [],
   "assets": {
     "icon": null,
     "banner": null

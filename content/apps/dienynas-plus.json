@@ -188,6 +188,73 @@
       "title": "First release"
     }
   ],
+  "film": {
+    "video": "https://gadominas.github.io/Tamo-/assets/media/promo.mp4",
+    "poster": "https://gadominas.github.io/Tamo-/assets/media/promo-poster.jpg",
+    "captions": "https://gadominas.github.io/Tamo-/assets/media/promo.vtt",
+    "duration": 61,
+    "width": 1920,
+    "height": 1080,
+    "headline": "Laura catches up on the school week in a minute",
+    "label": "Laura opens Dienynas+: today's lessons and tomorrow on one page, homework by due date, a week of messages, then Ask lists the coming tests and sums up today's messages in English",
+    "note": "Dienynas+'s real screens, recorded in the Scriptable emulator with an invented family and school and the AI's answers scripted. The voice is synthetic. Unofficial: not affiliated with TAMO, Anthropic or OpenAI."
+  },
+  "blueprints": [
+    {
+      "id": "stability-patterns",
+      "name": "Stability patterns",
+      "version": "1.0.2",
+      "since": "1.15.0"
+    },
+    {
+      "id": "in-app-updates",
+      "name": "In-app updates",
+      "version": "1.1.1",
+      "since": "1.15.0"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "version": "2.0.1",
+      "since": "1.15.0"
+    },
+    {
+      "id": "ai-configuration",
+      "name": "AI configuration",
+      "version": "1.0.2",
+      "since": "1.15.0"
+    },
+    {
+      "id": "launch-screen",
+      "name": "Launch screen",
+      "version": "1.0.2",
+      "since": "1.15.0"
+    },
+    {
+      "id": "widgets",
+      "name": "Widgets",
+      "version": "1.1.1",
+      "since": "1.14.4"
+    },
+    {
+      "id": "ai-invitation",
+      "name": "AI invitation",
+      "version": "1.2.2",
+      "since": "1.15.0"
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Anonymous usage analytics",
+      "version": "1.1.1",
+      "since": "1.15.0"
+    },
+    {
+      "id": "pull-to-refresh",
+      "name": "Pull to refresh",
+      "version": "1.1.0",
+      "since": "1.16.0"
+    }
+  ],
   "assets": {
     "icon": "apps/dienynas-plus/icon.png",
     "banner": "apps/dienynas-plus/banner.png"
